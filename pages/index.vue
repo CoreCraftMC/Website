@@ -1,4 +1,8 @@
 <script setup lang="ts">
+definePageMeta({
+  layout: 'dark'
+})
+
 const route = useRoute()
 </script>
 
