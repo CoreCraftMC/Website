@@ -8,9 +8,9 @@ const route = useRoute()
 
 <template>
   <div>
-    <h1>The home page!</h1>
+    <h1>The voting Page!</h1>
     <p>Current route: {{ route.path }}</p>
 
-    <NuxtLink to="/vote">Vote Page</NuxtLink>
+    <NuxtLink to="/vuejs/public">Home Page</NuxtLink>
   </div>
 </template>
