@@ -9,6 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
     "@astrojs/vue": "^5.0.6",
     "astro": "^5.1.9",
     "vue": "^3.5.13"
