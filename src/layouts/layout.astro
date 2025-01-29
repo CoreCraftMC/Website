@@ -1,32 +1,39 @@
 ---
+import MetaData from '../components/metadata.astro'
+
+import Header from '../components/header.astro'
+import Footer from '../components/footer.astro'
+
+const { title, description } = Astro.props
+
+import '../styles/global.css'
 ---
 
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
+<MetaData title={title} description={description} />
 
-		<meta name="viewport" content="width=device-width" />
+<body>
+<Header />
 
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-
-		<meta property="og:type" content="website" />
-		<meta property="og:url" content={`https://corecraft.me/`} />
-		<meta property="og:description" content="The official website for CoreCraft Network!"/>
-		<meta name="generator" content={Astro.generator} />
-
-		<title>CoreCraft | Home</title>
-	</head>
-	<body>
-		<slot />
-	</body>
+<Footer/>
+</body>
 </html>
 
 <style>
-	html,
-	body {
+	html, body {
 		margin: 0;
 		width: 100%;
 		height: 100%;
+
+		overflow-x: hidden;
+
+		background-color: var(--dark-theme-main);
+
+		font-family: var(--font-family-root), sans-serif;
+	}
+
+	.navigation {
+		color: white;
 	}
 </style>
