@@ -18,10 +18,8 @@ import {Icon} from "astro-icon/components";
 
 <style>
     .left_sidebar {
-        max-width: 10em;
-        height: 15em;
-
-        margin: 13em 0 0 18em;
+        display: flex;
+        flex-direction: column;
 
         padding: 1em 2em;
     }
@@ -38,17 +36,11 @@ import {Icon} from "astro-icon/components";
         padding-bottom: 35px;
     }
 
-    .social-icon {
-        padding-bottom: 10px;
-    }
-
     .social-links {
         width: 32px;
     }
 
     [data-icon] {
-        display: flex;
-
         height: 36px;
         width: 36px;
 
