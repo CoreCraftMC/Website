@@ -1,0 +1,71 @@
+---
+import {Icon} from "astro-icon/components";
+import Sidebar from "./sidebar.astro";
+---
+
+<header>
+    <div class="navigation">
+        <div class="ip_button">
+            <h1>PLAY.CORECRAFT.ME</h1>
+        </div>
+
+        <div class="search_bar" inputmode="search">
+            <Icon name="material-symbols:search"></Icon>
+
+            Find yourself some friends
+        </div>
+
+        <Sidebar />
+    </div>
+</header>
+
+<style>
+    header {
+        background-color: black;
+
+        height: 35em;
+
+        display: flex;
+    }
+
+    .ip_button {
+        color: white;
+
+        background-color: red;
+
+        max-width: 11em;
+        height: 1.8em;
+
+        margin: 0;
+
+        border-radius: 0.9em;
+
+        text-align: center;
+    }
+
+    .ip_button > h1 {
+        font-size: 0.9em;
+
+        text-align: center;
+
+        justify-content: center;
+
+        display: inline;
+    }
+
+    .search_bar {
+        align-content: center;
+
+        font-size: 0.8em;
+
+        border-bottom-color: green;
+        border-bottom-style: solid;
+
+        max-width: 16em;
+        height: 1.4em;
+
+        position: relative;
+
+        color: white;
+    }
+</style>
