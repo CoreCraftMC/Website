@@ -15,7 +15,6 @@
     "vue-router": "latest"
   },
   "devDependencies": {
-    "@nuxt/icon": "^1.10.3",
-    "@pinia/nuxt": "^0.9.0"
+    "@nuxt/icon": "^1.10.3"
   }
 }

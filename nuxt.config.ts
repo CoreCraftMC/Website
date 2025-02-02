@@ -17,5 +17,5 @@ export default defineNuxtConfig({
     }
   },
 
-  modules: ['@pinia/nuxt', '@nuxt/icon']
+  modules: ['@nuxt/icon']
 })
