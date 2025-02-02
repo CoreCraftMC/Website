@@ -1,9 +1,7 @@
-<script lang="ts">
-import Layout from "~/components/layout.vue";
+<script setup>
+import Layout from "~/layouts/layout.vue";
 </script>
 
 <template>
-  <h1>The homepage of Corecraft</h1>
-
-  <Layout title="CoreCraft | Home" description="The homepage of CoreCraft"/>
+  <Layout page-title="CoreCraft | Home" page-description="The homepage of CoreCraft"/>
 </template>
