@@ -5,12 +5,12 @@
 <template>
   <header>
     <div class="navigation-bar">
-      <img src="~/assets/ui/menu.svg" alt="The menu icon which shows extra options" class="menu-icon"/>
+      <Icon name="ic:outline-menu" class="icon"/>
 
       <div class="social-links">
-        <a href="https://discord.com/invite/xaWTAyk2bX" aria-label="corecraft_discord_server"><img src="~/assets/ui/social/discord.svg" alt="The discord logo"/></a>
-        <a href="https://www.youtube.com/@CoreCraftNetwork" aria-label="corecraft_youtube_channel"><img src="~/assets/ui/social/youtube.svg" alt="The youtube logo"/></a>
-        <a href="https://twitter.com/CoreCraftRealms" aria-label="corecraft_twitter"><img src="~/assets/ui/social/twitter.svg" alt="The twitter logo"/> </a>
+        <a href="https://discord.com/invite/xaWTAyk2bX" aria-label="corecraft_discord_server"><Icon name="mdi:discord" class="icon"/></a>
+        <a href="https://www.youtube.com/@CoreCraftNetwork" aria-label="corecraft_youtube_channel"><Icon name="uil:youtube" class="icon"/></a>
+        <a href="https://twitter.com/CoreCraftRealms" aria-label="corecraft_twitter"><Icon name="uil:twitter" class="icon"/></a>
       </div>
     </div>
   </header>
@@ -23,9 +23,25 @@ header {
   display: flex;
 }
 
-.navigation-bar, .social-links > a > img {
+.icon {
+  color: white;
+
   height: 2.1em;
   width: 2.1em;
+
+  display: flex;
+
+  padding-bottom: 0.8em;
+}
+
+.icon:hover {
+  color: var(--button-color);
+}
+
+@media only screen and (max-width: 1000px) {
+  .icon {
+    color: red;
+  }
 }
 
 .navigation-bar {

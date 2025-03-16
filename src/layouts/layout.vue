@@ -14,15 +14,21 @@ const props = defineProps({
   }
 })
 
+useSeoMeta({
+  title: props.pageTitle,
+  ogTitle: props.pageTitle,
+  ogSiteName: "CoreCraft",
+  description: props.pageDescription,
+  ogDescription: props.pageDescription,
+
+  twitterDescription: "One of the oldest Minecraft servers to date, founded in 1.5.2 with a heavy pvp environment. That hasn't changed.",
+  twitterSite: "@CoreCraftRealms",
+  twitterCard: "summary",
+})
+
 </script>
 
 <template>
-  <Head>
-    <Title>{{ props.pageTitle }}</Title>
-
-    <Meta name="description" :content="props.pageDescription" />
-  </Head>
-
   <Header/>
 
   <Footer/>
