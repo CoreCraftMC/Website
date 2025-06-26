@@ -7,11 +7,9 @@
     <div class="navigation-bar">
       <Icon name="ic:outline-menu" class="icon"/>
 
-      <div class="social-links">
-        <a href="https://discord.com/invite/xaWTAyk2bX" aria-label="corecraft_discord_server"><Icon name="mdi:discord" class="icon"/></a>
-        <a href="https://www.youtube.com/@CoreCraftNetwork" aria-label="corecraft_youtube_channel"><Icon name="uil:youtube" class="icon"/></a>
-        <a href="https://twitter.com/CoreCraftRealms" aria-label="corecraft_twitter"><Icon name="uil:twitter" class="icon"/></a>
-      </div>
+      <NuxtLink to="https://discord.com/invite/xaWTAyk2bX" class="button" aria-label="corecraft_discord_server"><Icon name="mdi:discord" class="icon"/></NuxtLink>
+      <NuxtLink to="https://www.youtube.com/@CoreCraftNetwork" class="button" aria-label="corecraft_youtube_channel"><Icon name="uil:youtube" class="icon"/></NuxtLink>
+      <NuxtLink to="https://twitter.com/CoreCraftRealms" class="button" aria-label="corecraft_twitter"><Icon name="uil:twitter" class="icon"/></NuxtLink>
     </div>
   </header>
 </template>
@@ -51,9 +49,5 @@ header {
   padding: 1em 2em;
 
   user-select: none;
-}
-
-.social-links {
-  padding-top: 2.5em;
 }
 </style>

@@ -1,4 +1,9 @@
 <template>
-  <NuxtLayout/>
-  <NuxtPage/>
+  <Html>
+    <Body>
+      <NuxtLayout>
+        <NuxtPage/>
+      </NuxtLayout>
+    </Body>
+  </Html>
 </template>

@@ -6,12 +6,10 @@
   </footer>
 </template>
 
-<style>
+<style scoped>
 footer {
-  color: var(--dark-theme-text);
-
-  padding: 1em 0.5em;
   text-align: center;
+  margin-top: auto;
   width: 100%;
 }
 </style>

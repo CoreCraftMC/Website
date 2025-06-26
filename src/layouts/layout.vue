@@ -16,20 +16,42 @@ const props = defineProps({
 
 useSeoMeta({
   title: props.pageTitle,
+  description: props.pageDescription,
+
   ogTitle: props.pageTitle,
   ogSiteName: "CoreCraft",
-  description: props.pageDescription,
+  ogImage: "https://ryderbelserion.com/assets/img/characters/beidou.webp",
+  ogUrl: "https://corecraft.me",
   ogDescription: props.pageDescription,
 
-  twitterDescription: "One of the oldest Minecraft servers to date, founded in 1.5.2 with a heavy pvp environment. That hasn't changed.",
+  twitterDescription: props.pageDescription,
   twitterSite: "@CoreCraftRealms",
-  twitterCard: "summary",
+  twitterTitle: props.pageTitle,
+  twitterImage: "https://ryderbelserion.com/assets/img/characters/beidou.webp",
+  twitterCard: "summary_large_image",
 })
-
 </script>
 
 <template>
-  <Header/>
+  <div class="layout">
+    <Header/>
 
-  <Footer/>
+    <main>
+      <slot></slot>
+    </main>
+
+    <Footer/>
+  </div>
 </template>
+
+<style scoped>
+.layout {
+  display: flex;
+  flex-direction: column;
+
+  align-self: center;
+
+  min-height: 100vh;
+  min-width: 100vw; /* maybe you want this to be var(--wrap) instead? your choice */
+}
+</style>
