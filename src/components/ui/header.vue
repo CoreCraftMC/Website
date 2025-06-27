@@ -37,8 +37,8 @@ header {
 }
 
 @media only screen and (max-width: 1000px) {
-  .icon {
-    color: red;
+  .button {
+    display: none;
   }
 }
 
