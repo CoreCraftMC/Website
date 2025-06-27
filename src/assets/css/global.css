@@ -1,5 +1,6 @@
 :root {
     --background-body: #273644;
+    --secondary-background-body: #2d4053;
     --secondary-body: #73a2d3;
 
     --button-color: #ea3a5e; /* used for buttons */
@@ -9,9 +10,10 @@
 
     /* if using scss, you can change this line to: */
     /* $font-family-serif: "Montserrat", serif; */
+    /* font- family: $ font-family-serif; */
     --font-family-serif: "Montserrat", serif;
 
-    --wrap: 1400px;
+    --wrap: 2300px;
 }
 
 html, body {
@@ -23,8 +25,6 @@ html, body {
 body {
     background-color: var(--background-body);
 
-    /* if using scss, you can change this line to: */
-    /* font-family: $font-family-serif; */
     font-family: var(--font-family-serif), serif;
 
     color: var(--text-main);
