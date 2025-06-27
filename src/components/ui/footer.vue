@@ -1,8 +1,8 @@
 <template>
   <footer>
-    <span>
+    <h1>
         &copy; 2015-{{ new Date().getFullYear() }} | CoreCraft Network
-    </span>
+    </h1>
   </footer>
 </template>
 
@@ -11,5 +11,9 @@ footer {
   text-align: center;
   margin-top: auto;
   width: 100%;
+}
+
+h1 {
+  font-size: 13px;
 }
 </style>
