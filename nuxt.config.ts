@@ -13,10 +13,13 @@ export default defineNuxtConfig({
       ]
     }
   },
+
   compatibilityDate: '2024-11-01',
   devtools: { enabled: false },
 
   srcDir: 'src',
+
+  ssr: true,
 
   css: ['~/assets/css/global.css'],
 
@@ -31,5 +34,7 @@ export default defineNuxtConfig({
     }
   },
 
-  modules: ['@nuxt/icon']
+  modules: [
+      '@nuxt/icon'
+  ]
 })
