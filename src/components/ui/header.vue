@@ -16,7 +16,7 @@
 
 <style scoped>
 header {
-  height: 35em;
+  height: 15em;
 
   display: flex;
 }
