@@ -49,9 +49,12 @@ useSeoMeta({
   display: flex;
   flex-direction: column;
 
-  align-self: center;
+  margin: 0 auto;
+
+  background-color: var(--secondary-background-body);
 
   min-height: 100vh;
-  min-width: 100vw; /* maybe you want this to be var(--wrap) instead? your choice */
+
+  max-width: var(--wrap);
 }
 </style>
