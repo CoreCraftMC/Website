@@ -1,7 +1,6 @@
 :root {
-    --background-body: #273644;
-    --secondary-background-body: #2d4053;
-    --secondary-body: #73a2d3;
+    --background-body: #1a242d;
+    --secondary-body: #273644;
 
     --button-color: #ea3a5e; /* used for buttons */
     --hover-color: #ea3a5e; /* used for border on hover */
@@ -13,7 +12,7 @@
     /* font- family: $ font-family-serif; */
     --font-family-serif: "Montserrat", serif;
 
-    --wrap: 2300px;
+    --wrap: 1600px;
 }
 
 html, body {

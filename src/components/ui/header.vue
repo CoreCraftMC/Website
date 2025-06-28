@@ -1,53 +1,45 @@
-<script>
-
+<script setup>
+import SearchBox from '@/components/searchbox.vue';
 </script>
 
 <template>
   <header>
-    <div class="navigation-bar">
-      <Icon name="ic:outline-menu" class="icon"/>
+    <div class="search-container">
+      <!--<div class="ip_address">
+        <h1>PLAY.CORECRAFT.ME</h1>
+      </div>-->
 
-      <NuxtLink to="https://discord.com/invite/xaWTAyk2bX" class="button" aria-label="corecraft_discord_server"><Icon name="mdi:discord" class="icon"/></NuxtLink>
-      <NuxtLink to="https://www.youtube.com/@CoreCraftNetwork" class="button" aria-label="corecraft_youtube_channel"><Icon name="uil:youtube" class="icon"/></NuxtLink>
-      <NuxtLink to="https://twitter.com/CoreCraftRealms" class="button" aria-label="corecraft_twitter"><Icon name="uil:twitter" class="icon"/></NuxtLink>
+      <SearchBox/>
     </div>
   </header>
 </template>
 
 <style scoped>
 header {
-  height: 15em;
+  height: 8em;
+
+  background-color: var(--secondary-body);
 
   display: flex;
 }
 
-.icon {
-  color: white;
-
-  height: 2.1em;
-  width: 2.1em;
-
-  display: flex;
-
-  padding-bottom: 0.8em;
+.search-container {
+  margin: 0 auto;
 }
 
-.icon:hover {
-  color: var(--button-color);
-}
+.ip_address {
+  font-size: 8px;
 
-@media only screen and (max-width: 1000px) {
-  .button {
-    display: none;
-  }
-}
+  font-family: "JetBrains Mono Thin", sans-serif;
 
-.navigation-bar {
-  flex-direction: column;
-  display: flex;
+  background-color: var(--button-color);
 
-  padding: 1em 2em;
+  text-align: center;
 
-  user-select: none;
+  margin-left: 3em;
+
+  border-radius: 5px;
+  width: 25em;
+  height: 5em;
 }
 </style>

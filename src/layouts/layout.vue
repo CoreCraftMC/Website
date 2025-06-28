@@ -1,6 +1,7 @@
 <script setup>
-import Header from "~/components/ui/header.vue";
-import Footer from "~/components/ui/footer.vue";
+import Header from "@/components/ui/header.vue";
+import Footer from "@/components/ui/footer.vue";
+import Sidebar from "@/components/sidebar.vue";
 
 const props = defineProps({
   pageTitle: {
@@ -33,6 +34,8 @@ useSeoMeta({
 </script>
 
 <template>
+  <Sidebar/>
+
   <div class="layout">
     <Header/>
 
@@ -51,10 +54,18 @@ useSeoMeta({
 
   margin: 0 auto;
 
-  background-color: var(--secondary-background-body);
-
   min-height: 100vh;
 
-  max-width: var(--wrap);
+  max-width: 100vw;
+}
+
+main {
+  margin: 0 auto;
+
+  width: var(--wrap);
+
+  max-width: 100%;
+  min-height: 100%;
+  background-color: var(--secondary-body);
 }
 </style>
