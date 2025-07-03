@@ -23,6 +23,10 @@ export default defineNuxtConfig({
 
   css: ['~/assets/css/global.css'],
 
+  robots: {
+    blockNonSeoBots: true
+  },
+
   /* makes working with scss more optimized */
   vite: {
     css: {
