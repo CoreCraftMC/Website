@@ -27,6 +27,11 @@ export default defineNuxtConfig({
     blockNonSeoBots: true
   },
 
+  site: {
+    url: 'https://corecraft.me',
+    name: 'CoreCraft'
+  },
+
   /* makes working with scss more optimized */
   vite: {
     css: {
