@@ -8,19 +8,19 @@
 
 <style scoped>
 .search-box {
-  height: 24px;
-  width: 290px;
+  height: 1.5rem;
+  width: 18.125rem;
 
-  margin-bottom: 32px;
+  margin-bottom: 2rem;
 
   display: flex;
   flex-direction: row;
-  border-bottom: 1px solid gray;
+  border-bottom: 0.063rem solid gray;
 }
 
 .search-button {
-  height: 24px;
-  width: 24px;
+  height: 1.5rem;
+  width: 1.5rem;
 
   cursor: pointer;
 }
@@ -31,11 +31,11 @@
 
 .search-input {
   background-color: transparent;
-  padding-left: 7px;
-  padding-top: 3px;
+  padding-left: 0.438rem;
+  padding-top: 0.188rem;
   border: none;
   color: white;
-  font-size: 12px;
+  font-size: 0.75rem;
   width: 100%;
 }
 </style>

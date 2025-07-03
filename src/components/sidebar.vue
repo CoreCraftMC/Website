@@ -9,15 +9,15 @@
 
 <style scoped>
 .wrapper {
-  width: 45px;
-  max-width: 65px;
+  width: 2.813rem;
+  max-width: 4.063rem;
 
   background-color: var(--secondary-body);
 
   flex-direction: column;
   display: flex;
 
-  padding: 2em 1em 1em 25px;
+  padding: 2rem 1rem 1rem 1.563rem;
 
   user-select: none;
 
@@ -27,8 +27,8 @@
 .button {
   color: white;
 
-  height: 32px;
-  width: 32px;
+  height: 2rem;
+  width: 2rem;
 
   padding-bottom: 1.3em;
 }

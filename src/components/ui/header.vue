@@ -1,45 +1,28 @@
-<script setup>
-import SearchBox from '@/components/searchbox.vue';
+<script setup lang="ts">
+import Links from "@/components/ui/navigation/links.vue";
 </script>
 
 <template>
   <header>
-    <div class="search-container">
-      <!--<div class="ip_address">
-        <h1>PLAY.CORECRAFT.ME</h1>
-      </div>-->
+    <NuxtLink to="/"><img src="/graphics/avatar.png" alt="Avatar"/></NuxtLink>
 
-      <SearchBox/>
-    </div>
+    <Links/>
   </header>
 </template>
 
 <style scoped>
 header {
-  height: 8em;
-
-  background-color: var(--secondary-body);
-
   display: flex;
+
+  margin-top: 1.5rem;
 }
 
-.search-container {
-  margin: 0 auto;
-}
+img {
+  height: 3rem;
+  width: 3rem;
 
-.ip_address {
-  font-size: 8px;
-
-  font-family: "JetBrains Mono Thin", sans-serif;
-
-  background-color: var(--button-color);
-
-  text-align: center;
-
-  margin-left: 3em;
-
-  border-radius: 5px;
-  width: 25em;
-  height: 5em;
+  border-radius: 50%;
+  align-self: center;
+  margin-left: 1rem;
 }
 </style>

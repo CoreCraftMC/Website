@@ -12,7 +12,7 @@
     /* font- family: $ font-family-serif; */
     --font-family-serif: "Montserrat", serif;
 
-    --wrap: 1600px;
+    --layout-width: 100rem;
 }
 
 html, body {

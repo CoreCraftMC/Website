@@ -14,6 +14,6 @@ footer {
 }
 
 h1 {
-  font-size: 13px;
+  font-size: 1rem;
 }
 </style>

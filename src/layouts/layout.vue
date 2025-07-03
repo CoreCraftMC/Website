@@ -34,8 +34,6 @@ useSeoMeta({
 </script>
 
 <template>
-  <Sidebar/>
-
   <div class="layout">
     <Header/>
 
@@ -55,17 +53,10 @@ useSeoMeta({
   margin: 0 auto;
 
   min-height: 100vh;
-
   max-width: 100vw;
-}
 
-main {
-  margin: 0 auto;
+  width: var(--layout-width);
 
-  width: var(--wrap);
-
-  max-width: 100%;
-  min-height: 100%;
-  background-color: var(--secondary-body);
+  user-select: none;
 }
 </style>
