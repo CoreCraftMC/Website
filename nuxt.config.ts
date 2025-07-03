@@ -15,7 +15,7 @@ export default defineNuxtConfig({
   },
 
   compatibilityDate: '2024-11-01',
-  devtools: { enabled: false },
+  devtools: { enabled: true },
 
   srcDir: 'src',
 
@@ -43,5 +43,5 @@ export default defineNuxtConfig({
     }
   },
 
-  modules: ['@nuxt/icon']
+  modules: ['@nuxt/icon', '@nuxtjs/sitemap', '@nuxtjs/robots']
 })
