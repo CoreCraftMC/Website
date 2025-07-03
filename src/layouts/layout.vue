@@ -1,7 +1,6 @@
 <script setup>
 import Header from "@/components/ui/header.vue";
 import Footer from "@/components/ui/footer.vue";
-import Sidebar from "@/components/sidebar.vue";
 
 const props = defineProps({
   pageTitle: {
