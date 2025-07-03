@@ -34,5 +34,5 @@ export default defineNuxtConfig({
     }
   },
 
-  modules: ['@nuxt/icon', '@nuxt/image']
+  modules: ['@nuxt/icon']
 })
