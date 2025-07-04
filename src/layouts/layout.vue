@@ -20,14 +20,14 @@ useSeoMeta({
 
   ogTitle: props.pageTitle,
   ogSiteName: "CoreCraft",
-  ogImage: "https://github.com/ryderbelserion/Branding/blob/main/orgs/corecraft/logos/CoreCraft.png",
+  ogImage: "https://raw.githubusercontent.com/ryderbelserion/Branding/refs/heads/main/orgs/corecraft/logos/CoreCraft.webp",
   ogUrl: "https://corecraft.me",
   ogDescription: props.pageDescription,
 
   twitterDescription: props.pageDescription,
   twitterSite: "@CoreCraftRealms",
   twitterTitle: props.pageTitle,
-  twitterImage: "https://github.com/ryderbelserion/Branding/blob/main/orgs/corecraft/logos/CoreCraft.png",
+  twitterImage: "https://raw.githubusercontent.com/ryderbelserion/Branding/refs/heads/main/orgs/corecraft/logos/CoreCraft.webp",
   twitterCard: "summary_large_image",
 })
 </script>
