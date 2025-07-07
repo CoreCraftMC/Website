@@ -23,12 +23,9 @@ nav {
 .link {
   color: white;
 
-  text-align: center;
-
   text-decoration: none;
 
-  height: 3.5rem;
-  width: 3.8rem;
+  margin-right: 1.3rem;
 
   line-height: 3rem;
 
