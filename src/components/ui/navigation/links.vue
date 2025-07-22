@@ -2,7 +2,8 @@
   <nav>
     <div class="links">
       <NuxtLink to="/" class="link">Home</NuxtLink>
-      <NuxtLink to="/history" class="link">History</NuxtLink>
+      <NuxtLink to="/vote" class="link">Vote</NuxtLink>
+      <!--<NuxtLink to="/history" class="link">History</NuxtLink>-->
     </div>
   </nav>
 </template>
