@@ -1,6 +1,7 @@
 :root {
     --background-body: #1a242d;
     --secondary-body: #273644;
+    --darker-body: #202a32;
 
     --button-color: #ea3a5e; /* used for buttons */
     --hover-color: #ea3a5e; /* used for border on hover */

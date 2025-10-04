@@ -32,16 +32,5 @@ export default defineNuxtConfig({
     name: 'CoreCraft'
   },
 
-  /* makes working with scss more optimized */
-  vite: {
-    css: {
-      preprocessorOptions: {
-        scss: {
-          api: 'modern'
-        }
-      }
-    }
-  },
-
-  modules: ['@nuxt/icon', '@nuxtjs/sitemap', '@nuxtjs/robots']
+  modules: ['@nuxt/icon', '@nuxt/image', '@nuxtjs/sitemap', '@nuxtjs/robots']
 })
