@@ -7,9 +7,9 @@ import Layout from "@/layouts/layout.vue";
     <div class="container">
 
       <div class="header">
-        <NuxtImg class="avatar" src="/skull.gif" alt="Ryder Belserion's Banner"></NuxtImg>
+        <NuxtImg class="banner" src="banner.webp" alt="Ryder Belserion's Banner"></NuxtImg>
 
-        <NuxtImg class="avatar" src="/avatar.webp" alt="Ryder Belserion's Avatar"></NuxtImg>
+        <NuxtImg class="avatar" src="avatar.webp" alt="Ryder Belserion's Avatar"></NuxtImg>
 
         <p class="name">Ryder Belserion</p>
       </div>

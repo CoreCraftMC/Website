@@ -1,36 +1,48 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
-
+// noinspection TypeScriptUnresolvedReference
 export default defineNuxtConfig({
-  app: {
-    head: {
-      charset: 'utf-8',
-      viewport: 'width=device-width, initial-scale=1',
-      htmlAttrs: {
-        lang: 'en'
-      },
-      link: [
-        { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }
-      ]
-    }
-  },
+    app: {
+        head: {
+            charset: 'utf-8',
+            viewport: 'width=device-width, initial-scale=1',
 
-  compatibilityDate: '2024-11-01',
-  devtools: { enabled: true },
+            htmlAttrs: {
+                lang: 'en'
+            },
 
-  srcDir: 'src',
+            link: [
+                {
+                    rel: 'icon',
+                    type: 'image/x-icon',
+                    href: '/favicon.ico'
+                }
+            ]
+        }
+    },
 
-  ssr: true,
+    compatibilityDate: '2025-07-15',
 
-  css: ['~/assets/css/global.css'],
+    devtools: {
+        enabled: true
+    },
 
-  robots: {
-    blockNonSeoBots: true
-  },
+    image: {
+        format: ['webp', 'gif'],
+        inject: true
+    },
 
-  site: {
-    url: 'https://corecraft.me',
-    name: 'CoreCraft'
-  },
+    ssr: true,
 
-  modules: ['@nuxt/icon', '@nuxt/image', '@nuxtjs/sitemap', '@nuxtjs/robots']
+    css: ['~/assets/css/global.css'],
+
+    site: {
+        url: 'https://corecraft.me',
+        name: 'CoreCraft'
+    },
+
+    robots: {
+        blockNonSeoBots: true
+    },
+
+    modules: ['@nuxt/image', '@nuxtjs/sitemap', '@nuxtjs/robots', '@nuxt/icon']
 })

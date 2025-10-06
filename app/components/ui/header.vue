@@ -4,7 +4,7 @@ import Links from "@/components/ui/navigation/links.vue";
 
 <template>
   <header>
-    <NuxtLink to="/profile"><NuxtImg class="avatar" src="avatar.webp" alt="Profile Picture"/></NuxtLink>
+    <NuxtLink to="/profile"><NuxtImg class="avatar" src="avatar.webp"/></NuxtLink>
 
     <Links/>
   </header>
