@@ -4,7 +4,7 @@ import Links from "@/components/ui/navigation/links.vue";
 
 <template>
   <header>
-    <NuxtLink to="/"><img src="/graphics/avatar.png" alt="Avatar"/></NuxtLink>
+    <NuxtLink to="/profile"><NuxtImg class="avatar" src="avatar.webp"/></NuxtLink>
 
     <Links/>
   </header>
@@ -17,7 +17,7 @@ header {
   margin-top: 1.5rem;
 }
 
-img {
+.avatar {
   height: 3rem;
   width: 3rem;
 
