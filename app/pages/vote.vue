@@ -19,7 +19,7 @@ import Layout from "@/layouts/layout.vue";
       <div class="vote-grid">
         <NuxtLink to="https://www.planetminecraft.com/member/corecraftnetwork/" class="vote-item">
           <p>PlanetMinecraft</p>
-          <Icon name=""></Icon>
+          <!--<Icon name=""></Icon>-->
         </NuxtLink>
         <NuxtLink class="unavailable">
           <p>TBD</p>

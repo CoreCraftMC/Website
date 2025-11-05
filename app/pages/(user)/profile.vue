@@ -57,6 +57,8 @@ import Layout from "@/layouts/layout.vue";
   width: 128px;
 
   margin: 0 auto;
+
+  border-radius: 50%;
 }
 
 .header > .name {
