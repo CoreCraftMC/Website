@@ -5,6 +5,7 @@ defineProps({
     required: false,
     default: ''
   },
+
   hasBorder: {
     type: Boolean,
     default: false

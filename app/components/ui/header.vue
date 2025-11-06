@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import Links from "@/components/ui/navigation/links.vue";
-import Button from "~/components/buttons/custom/button.vue";
+import Button from "@/components/buttons/custom/button.vue";
 
 function copy(text: string) {
   navigator.clipboard.writeText(text)
@@ -31,7 +31,16 @@ header {
 
   height: 28px;
 
-  background-color: black;
+  background: linear-gradient(-85deg, var(--secondary-body) 30%, var(--button-color));
   border: 0.02rem none;
+}
+
+.ip-button:hover {
+  border-color: var(--hover-color);
+  border-style: solid;
+
+  background: none;
+
+  cursor: pointer;
 }
 </style>
