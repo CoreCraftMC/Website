@@ -1,10 +1,15 @@
 <script setup lang="ts">
 import Links from "@/components/ui/navigation/links.vue";
+import Button from "~/components/buttons/custom/button.vue";
+
+function copy(text: string) {
+  navigator.clipboard.writeText(text)
+}
 </script>
 
 <template>
   <header>
-    <NuxtLink to="/profile"><NuxtImg class="avatar" src="avatar.webp"/></NuxtLink>
+    <Button @click="copy(`play.corecraft.me`)" class="ip-button" button-text="PLAY.CORECRAFT.ME" font-size="0.8rem" height="28px" width="160px"/>
 
     <Links/>
   </header>
@@ -14,15 +19,19 @@ import Links from "@/components/ui/navigation/links.vue";
 header {
   display: flex;
 
-  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  margin-top: 0.7rem;
 }
 
-.avatar {
-  height: 3rem;
-  width: 3rem;
+.ip-button {
+  border-radius: 0.5rem;
 
-  border-radius: 50%;
-  align-self: center;
   margin-left: 1rem;
+  margin-top: 0.7rem;
+
+  height: 28px;
+
+  background-color: black;
+  border: 0.02rem none;
 }
 </style>
