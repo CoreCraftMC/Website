@@ -9,13 +9,11 @@ const handleError = () => clearError({ redirect: '/' })
   <div class="layout">
     <Header></Header>
 
-    <main>
-      <div class="container">
-        <p>You sure you know where you are going? Do you need a map?</p>
+    <div class="container">
+      <p>You sure you know where you are going? Do you need a map?</p>
 
-        <button @click="handleError">Go Back</button>
-      </div>
-    </main>
+      <button @click="handleError">Go Back</button>
+    </div>
 
     <Footer/>
   </div>

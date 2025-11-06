@@ -36,9 +36,7 @@ useSeoMeta({
   <div class="layout">
     <Header/>
 
-    <main>
-      <slot></slot>
-    </main>
+    <slot></slot>
 
     <Footer/>
   </div>
