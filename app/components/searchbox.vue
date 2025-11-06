@@ -8,6 +8,22 @@
 
 <style scoped>
 .search-box {
+  display: flex;
+
+  border-bottom: 0.063rem solid gray;
+
+  align-items: center;
+
+  height: clamp(1.5rem, 3vw, 4rem);
+  width: clamp(18.125rem, 3vw, 4rem);
+}
+
+.search-input {
+  background: transparent;
+  border: none;
+}
+
+/*.search-box {
   height: 1.5rem;
   width: 18.125rem;
 
@@ -37,5 +53,5 @@
   color: white;
   font-size: 0.75rem;
   width: 100%;
-}
+}*/
 </style>

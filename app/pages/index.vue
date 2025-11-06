@@ -21,10 +21,8 @@ import Social from "@/components/buttons/social.vue";
 .container {
   display: flex;
   flex-direction: column;
-  justify-content: center;
 
   margin: 0 auto;
-
   width: 50%;
 }
 
@@ -40,7 +38,7 @@ import Social from "@/components/buttons/social.vue";
 .title {
   font-weight: bold;
 
-  font-size: 1.3rem;
+  font-size: clamp(1.3rem, 3vw, 2rem);
 }
 
 .subtext::before {

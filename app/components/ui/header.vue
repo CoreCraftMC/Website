@@ -2,14 +2,18 @@
 import Links from "@/components/ui/navigation/links.vue";
 import Button from "@/components/buttons/custom/button.vue";
 
-function copy(text: string) {
-  navigator.clipboard.writeText(text)
-}
+import { useClipboard } from '@vueuse/core'
+
+const source = ref('Hello')
+const { copy, copied } = useClipboard({ source })
 </script>
 
 <template>
   <header>
-    <Button @click="copy(`play.corecraft.me`)" class="ip-button" button-text="PLAY.CORECRAFT.ME" font-size="0.8rem" height="28px" width="160px"/>
+    <div class="button-container">
+      <Button v-if="!copied" @click="copy(`play.corecraft.me`)" class="ip-button" button-text="PLAY.CORECRAFT.ME" font-size="0.8rem" height="28px" width="160px"/>
+      <Button v-else class="ip-button" button-text="COPIED!" font-size="0.8rem" height="28px" width="160px"/>
+    </div>
 
     <Links/>
   </header>
@@ -24,9 +28,11 @@ header {
 }
 
 .ip-button {
+  display: flex;
+
   border-radius: 0.5rem;
 
-  margin-left: 1rem;
+  margin-left: 0.5rem;
   margin-top: 0.7rem;
 
   height: 28px;
