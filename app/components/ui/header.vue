@@ -9,7 +9,7 @@ import { useTemplateRef } from 'vue'
 const message = ref('Click to Copy!')
 const source = ref('Clipboard')
 
-const { copy, copied } = useClipboard({ source })
+const { copy } = useClipboard({ source })
 
 const { isOutside } = useMouseInElement(useTemplateRef<HTMLDivElement>('ip-button'))
 
