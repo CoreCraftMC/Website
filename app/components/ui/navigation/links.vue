@@ -16,7 +16,6 @@ nav {
 }
 
 .links {
-  display: inherit;
   text-transform: uppercase;
   margin-right: 2.5rem;
 }

@@ -40,7 +40,6 @@ defineProps({
   min-height: v-bind(height);
   min-width: v-bind(width);
 
-  display: flex;
   justify-content: center;
   align-items: center;
 }
