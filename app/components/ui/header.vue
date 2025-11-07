@@ -6,21 +6,32 @@ import { useMouseInElement } from '@vueuse/core'
 import { useClipboard } from '@vueuse/core'
 import { useTemplateRef } from 'vue'
 
+const message = ref('Click to Copy!')
 const source = ref('Clipboard')
+
 const { copy, copied } = useClipboard({ source })
 
-const target = useTemplateRef<HTMLDivElement>('ip-button')
+const { isOutside } = useMouseInElement(useTemplateRef<HTMLDivElement>('ip-button'))
 
-const { isOutside } = useMouseInElement(target)
+function updateMessage(text: string) {
+  message.value = text
+}
+
+function updateName(text: string) {
+  updateMessage(text)
+
+  setTimeout(() => {
+    updateMessage("Click to Copy!")
+  }, 2000)
+}
 </script>
 
 <template>
   <header>
     <div class="button-container">
-      <Button @click="copy(`play.corecraft.me`)" ref="ip-button" class="ip-button" button-text="PLAY.CORECRAFT.ME" font-size="0.8rem" height="28px" width="160px"/>
+      <Button @click="copy(`play.corecraft.me`); updateName(`Copied to Clipboard!`)" ref="ip-button" class="ip-button" button-text="PLAY.CORECRAFT.ME" font-size="0.8rem" height="28px" width="160px"/>
 
-      <div v-if="!copied" v-show="!isOutside" class="ip-tooltip">Click to Copy!</div>
-      <div v-else class="ip-tooltip">Copied to Clipboard!</div>
+      <div v-show="!isOutside" v-text="message" class="ip-tooltip"/>
     </div>
 
     <Links/>
