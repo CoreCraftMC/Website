@@ -1,24 +1,25 @@
 :root {
-    --background-body: #1a242d;
-    --secondary-body: #273644;
-    --darker-body: #202a32;
+    --background-body: #1a242d; /* used for background */
+    --secondary-body: #273644; /* used for secondary bg */
+    --darker-body: #202a32; /* used for darker bg */
 
     --button-color: #ea3a5e; /* used for buttons */
 
     --hover-color: #ea3a5e; /* used for border on hover */
 
-    --text-main: #fff;
+    --text-main: #fff; /* used for main text */
 
     /* if using scss, you can change this line to: */
     /* $font-family-serif: "Montserrat", serif; */
     /* font- family: $ font-family-serif; */
     --font-family-serif: "Montserrat", serif;
 
-    --layout-width: 100rem;
+    --layout-wrap: 100rem;
 }
 
 html, body {
     min-height: 100vh;
+
     margin: 0;
     padding: 0;
 }
