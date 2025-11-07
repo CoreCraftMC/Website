@@ -34,7 +34,7 @@ header {
   margin-bottom: 1.5rem;
   margin-top: 0.9rem;
 
-  height: 64px;
+  height: 4rem;
 }
 
 .ip-tooltip {
