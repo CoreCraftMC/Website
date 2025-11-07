@@ -37,5 +37,3 @@
   color: var(--button-color);
 }
 </style>
-<script setup lang="ts">
-</script>

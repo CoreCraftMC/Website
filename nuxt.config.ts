@@ -1,5 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 // noinspection TypeScriptUnresolvedReference
+// noinspection JSUnusedGlobalSymbols
 export default defineNuxtConfig({
     app: {
         head: {
