@@ -22,7 +22,7 @@ function updateName(text: string) {
 
   setTimeout(() => {
     updateMessage("Click to Copy!")
-  }, 2000)
+  }, 1000)
 }
 </script>
 
