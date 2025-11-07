@@ -2,17 +2,25 @@
 import Links from "@/components/ui/navigation/links.vue";
 import Button from "@/components/buttons/custom/button.vue";
 
+import { useMouseInElement } from '@vueuse/core'
 import { useClipboard } from '@vueuse/core'
+import { useTemplateRef } from 'vue'
 
-const source = ref('Hello')
+const source = ref('Clipboard')
 const { copy, copied } = useClipboard({ source })
+
+const target = useTemplateRef<HTMLDivElement>('ip-button')
+
+const { isOutside } = useMouseInElement(target)
 </script>
 
 <template>
   <header>
     <div class="button-container">
-      <Button v-if="!copied" @click="copy(`play.corecraft.me`)" class="ip-button" button-text="PLAY.CORECRAFT.ME" font-size="0.8rem" height="28px" width="160px"/>
-      <Button v-else class="ip-button" button-text="COPIED!" font-size="0.8rem" height="28px" width="160px"/>
+      <Button @click="copy(`play.corecraft.me`)" ref="ip-button" class="ip-button" button-text="PLAY.CORECRAFT.ME" font-size="0.8rem" height="28px" width="160px"/>
+
+      <div v-if="!copied" v-show="!isOutside" class="ip-tooltip">Click to Copy!</div>
+      <div v-else class="ip-tooltip">Copied to Clipboard!</div>
     </div>
 
     <Links/>
@@ -24,7 +32,19 @@ header {
   display: flex;
 
   margin-bottom: 1.5rem;
-  margin-top: 0.7rem;
+  margin-top: 0.9rem;
+
+  height: 64px;
+}
+
+.ip-tooltip {
+  font-size: 0.6rem;
+
+  color: var(--button-color);
+
+  margin-top: 0.3rem;
+
+  text-align: center;
 }
 
 .ip-button {
@@ -42,11 +62,6 @@ header {
 }
 
 .ip-button:hover {
-  border-color: var(--hover-color);
-  border-style: solid;
-
-  background: none;
-
   cursor: pointer;
 }
 </style>
