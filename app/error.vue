@@ -29,9 +29,7 @@ const handleError = () => clearError({ redirect: '/' })
   align-self: center;
 
   min-height: 100vh;
-  max-width: 100vw;
-
-  width: var(--layout-width);
+  max-width: var(--layout-wrap);
 
   user-select: none;
 }

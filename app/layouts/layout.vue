@@ -50,9 +50,7 @@ useSeoMeta({
   margin: 0 auto;
 
   min-height: 100vh;
-  max-width: 100vw;
-
-  width: var(--layout-width);
+  max-width: var(--layout-wrap);
 
   user-select: none;
 }
