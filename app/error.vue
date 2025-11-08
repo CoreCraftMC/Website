@@ -3,6 +3,10 @@ import Header from "@/components/ui/header.vue";
 import Footer from "@/components/ui/footer.vue";
 
 const handleError = () => clearError({ redirect: '/' })
+
+useHead({
+  title: 'CoreCraft | Error'
+})
 </script>
 
 <template>
