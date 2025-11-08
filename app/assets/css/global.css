@@ -30,7 +30,4 @@ body {
     font-family: var(--font-family-serif), serif;
 
     color: var(--text-main);
-
-    flex-direction: column;
-    display: flex;
 }

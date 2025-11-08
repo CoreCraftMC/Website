@@ -14,12 +14,13 @@ footer {
   flex-direction: column;
 
   text-align: center;
-  margin-top: auto;
-  width: 100%;
-}
+  align-self: center;
 
-span {
-  font-size: 1rem;
+  font-size: clamp(0.8rem, 1.3vw, 1rem);
+
+  margin-top: 1rem;
+
+  width: 50%;
 }
 
 .button {

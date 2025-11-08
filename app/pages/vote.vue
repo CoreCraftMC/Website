@@ -1,5 +1,7 @@
 <script setup>
 import Layout from "@/layouts/layout.vue";
+
+const to_be_decided = ref('Unknown')
 </script>
 
 <template>
@@ -17,63 +19,77 @@ import Layout from "@/layouts/layout.vue";
       </div>
 
       <div class="vote-grid">
-        <NuxtLink to="https://www.planetminecraft.com/server/corecraft-pvp-152/" class="vote-item">
-          <p>PlanetMinecraft</p>
-          <!--<Icon name=""></Icon>-->
+        <NuxtLink to="https://www.planetminecraft.com/server/corecraft-pvp-152/" style="text-decoration: none">
+          <div class="vote-item">
+            <span>PlanetMinecraft</span>
+          </div>
         </NuxtLink>
-        <NuxtLink class="unavailable">
-          <p>TBD</p>
-        </NuxtLink>
-        <NuxtLink class="unavailable">
-          <p>TBD</p>
-        </NuxtLink>
-        <NuxtLink class="unavailable">
-          <p>TBD</p>
-        </NuxtLink>
-        <NuxtLink class="unavailable">
-          <p>TBD</p>
-        </NuxtLink>
-        <NuxtLink class="unavailable">
-          <p>TBD</p>
-        </NuxtLink>
+
+        <div v-text="to_be_decided" class="unavailable"/>
+        <div v-text="to_be_decided" class="unavailable"/>
+        <div v-text="to_be_decided" class="unavailable"/>
+        <div v-text="to_be_decided" class="unavailable"/>
+        <div v-text="to_be_decided" class="unavailable"/>
       </div>
     </div>
   </Layout>
 </template>
 
 <style scoped>
+@media screen and (min-width: 768px) {
+  .vote-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 2fr);
+
+    justify-self: center;
+
+    width: 50%;
+
+    margin-top: 0.8rem;
+  }
+}
+
 .title {
-  border-color: white;
-  border-style: solid;
-  padding: 0.7rem;
-
-  width: 50%;
-
-  display: flex;
-  justify-content: center;
+  width: 100%;
 
   margin: 0 auto;
 
-  box-sizing: border-box;
-}
+  font-size: clamp(0.7rem, 0.8vw + 1rem, 3rem);
 
-.vote-container {
-  display: block;
+  text-align: center;
 }
 
 .vote-rewards {
-  display: block;
+  background-color: #273644;
+
+  border-radius: 10px;
+
+  margin: 0 auto;
+
+  padding: min(1rem, 8%);
+
+  max-width: 55%;
+
+  font-size: clamp(0.42rem, 1.3vw + 0.3rem, 0.65rem);
+
+  align-content: center;
+  text-align: center;
 }
 
 .vote-grid {
   display: grid;
+  place-items: center;
+
+  justify-content: center;
+
+  gap: 0.5rem;
 }
 
 .vote-item, .unavailable {
-  height: 2.5rem;
+  height: clamp(2rem, 4vw, 2.5rem);
   width: 10rem;
 
-  margin-top: 2.3rem;
+  margin-top: 1.8rem;
 
   color: white;
 
@@ -81,9 +97,16 @@ import Layout from "@/layouts/layout.vue";
 
   background-color: var(--button-color);
 
-  justify-content: center;
-  align-items: center;
-  display: flex;
+  font-size: clamp(0.8rem, 1.3vw, 0.65rem);
+
+  text-decoration: none;
+
+  display: grid;
+  place-items: center;
+}
+
+.unavailable:hover {
+  cursor: not-allowed;
 }
 
 .vote-item:hover {
@@ -95,28 +118,5 @@ import Layout from "@/layouts/layout.vue";
   background-color: transparent;
 
   cursor: pointer;
-}
-
-.unavailable:hover {
-  cursor: not-allowed;
-}
-
-.vote-rewards {
-  display: grid;
-
-  background-color: #273644;
-
-  border-radius: 10px;
-
-  max-width: 31.25rem;
-  width: 31.25rem;
-}
-
-.vote-rewards-title {
-  font-size: 1.4rem;
-}
-
-.vote-rewards-description {
-  font-size: 0.8rem;
 }
 </style>

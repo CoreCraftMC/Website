@@ -40,7 +40,9 @@ useHead({
   <div class="layout">
     <Header/>
 
-    <slot></slot>
+    <div class="main">
+      <slot></slot>
+    </div>
 
     <Footer/>
   </div>
@@ -50,6 +52,7 @@ useHead({
 .layout {
   display: flex;
   flex-direction: column;
+  flex-wrap: wrap;
 
   margin: 0 auto;
 
@@ -57,5 +60,9 @@ useHead({
   max-width: var(--layout-wrap);
 
   user-select: none;
+}
+
+.main {
+  flex: 1;
 }
 </style>
