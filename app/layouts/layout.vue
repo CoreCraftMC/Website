@@ -30,6 +30,10 @@ useSeoMeta({
   twitterImage: "https://raw.githubusercontent.com/ryderbelserion/Branding/refs/heads/main/orgs/corecraft/logos/CoreCraft.webp",
   twitterCard: "summary_large_image",
 })
+
+useHead({
+  title: props.pageTitle
+})
 </script>
 
 <template>
