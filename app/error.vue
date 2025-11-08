@@ -7,9 +7,11 @@ const handleError = () => clearError({ redirect: '/' })
 
 <template>
   <div class="layout">
-    <Header></Header>
+    <Header/>
 
     <div class="container">
+      <NuxtImg class="avatar" src="error.png" alt="Error" width="96" height="96"/>
+
       <p>You sure you know where you are going? Do you need a map?</p>
 
       <button @click="handleError">Go Back</button>
@@ -23,10 +25,9 @@ const handleError = () => clearError({ redirect: '/' })
 .layout {
   display: flex;
   flex-direction: column;
+  flex-wrap: wrap;
 
   margin: 0 auto;
-
-  align-self: center;
 
   min-height: 100vh;
   max-width: var(--layout-wrap);
@@ -34,22 +35,22 @@ const handleError = () => clearError({ redirect: '/' })
   user-select: none;
 }
 
+.avatar {
+  justify-content: flex-end;
+  display: flex;
+}
+
 .container {
   flex-direction: column;
   display: flex;
+  flex: 1;
+
+  margin: 0 auto;
 
   align-items: center;
-  /* to make sure it stays in the middle? unless you want it to be full-width,
-  in that case modify the `width` property down below to 100% */
-  justify-self: center;
+  justify-content: center;
 
-  padding: 13em;
   width: 65%;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
 }
 
 button {
@@ -78,6 +79,6 @@ button:hover {
 }
 
 p {
-  font-size: 16px;
+  font-size: 1rem;
 }
 </style>

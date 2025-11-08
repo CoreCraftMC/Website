@@ -20,7 +20,7 @@ footer {
 
   margin-top: 1rem;
 
-  width: 50%;
+  width: 100%;
 }
 
 .button {
