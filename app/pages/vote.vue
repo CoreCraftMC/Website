@@ -36,25 +36,12 @@ const to_be_decided = ref('Unknown')
 </template>
 
 <style scoped>
-@media screen and (min-width: 768px) {
-  .vote-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 2fr);
-
-    justify-self: center;
-
-    width: 50%;
-
-    margin-top: 0.8rem;
-  }
-}
-
 .title {
   width: 100%;
 
   margin: 0 auto;
 
-  font-size: clamp(0.7rem, 0.8vw + 1rem, 3rem);
+  font-size: clamp(1rem, 0.8vw + 1.4rem, 2.5rem);
 
   text-align: center;
 }
@@ -66,11 +53,11 @@ const to_be_decided = ref('Unknown')
 
   margin: 0 auto;
 
-  padding: min(1rem, 8%);
+  padding: min(0.9rem, 8%);
 
   max-width: 55%;
 
-  font-size: clamp(0.42rem, 1.3vw + 0.3rem, 0.65rem);
+  font-size: clamp(0.50rem, 1.3vw + 0.5rem, 0.60rem);
 
   align-content: center;
   text-align: center;
@@ -79,6 +66,13 @@ const to_be_decided = ref('Unknown')
 .vote-grid {
   display: grid;
   place-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(min(50%, 14rem), 2fr));
+
+  justify-self: center;
+
+  width: 50%;
+
+  margin-top: 0.8rem;
 
   justify-content: center;
 

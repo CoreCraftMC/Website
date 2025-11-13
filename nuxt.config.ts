@@ -45,5 +45,18 @@ export default defineNuxtConfig({
         blockNonSeoBots: true
     },
 
-    modules: ['@nuxt/image', '@nuxtjs/sitemap', '@nuxtjs/robots', '@nuxt/icon', '@vueuse/nuxt']
+    viewport: {
+        breakpoints: {
+            tablet: 768
+        }
+    },
+
+    modules: [
+        '@nuxtjs/sitemap',
+        '@nuxtjs/robots',
+        '@nuxt/image',
+        '@nuxt/icon',
+        '@vueuse/nuxt',
+        'nuxt-viewport'
+    ]
 })
