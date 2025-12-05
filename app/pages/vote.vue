@@ -21,7 +21,7 @@ const to_be_decided = ref('Unknown')
       <div class="vote-grid">
         <NuxtLink to="https://www.planetminecraft.com/server/corecraft-pvp-152/" style="text-decoration: none">
           <div class="vote-item">
-            <span>PlanetMinecraft</span>
+            <span><Icon name="mdi:external-link" class="icon"/>PlanetMinecraft</span>
           </div>
         </NuxtLink>
 
@@ -112,5 +112,12 @@ const to_be_decided = ref('Unknown')
   background-color: transparent;
 
   cursor: pointer;
+}
+
+.icon {
+  display: flex;
+  float: left;
+  margin-top: 0.05rem;
+  margin-right: 0.2rem;
 }
 </style>
