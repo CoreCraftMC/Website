@@ -13,8 +13,8 @@ const to_be_decided = ref('Unknown')
     <div class="vote-container">
       <div class="vote-rewards">
         <h1 class="vote-rewards-title">Vote Rewards</h1>
-        <h2 class="vote-rewards-description">For every vote, you will automatically receive a key to open the Vote crate, <br> In addition, at the end of every month. the 3 players with the highest votes will receive the following rewards. <br>
-          <br> Rewards <br> 1) Lorem <br> 2) Ipsum
+        <h2 class="vote-rewards-description">For every vote, you will automatically receive 1x Vote Key and 25 Coins, <br> In addition, at the end of every month. the 3 players with the highest votes will receive the following rewards. <br>
+          <br> Rewards: <br> 1) 500 Coins <br> 2) 25 Vote Keys <br> 3) 100k In-Game Cash
         </h2>
       </div>
 
