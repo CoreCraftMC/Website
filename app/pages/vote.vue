@@ -64,17 +64,12 @@ const to_be_decided = ref('Unknown')
 }
 
 .vote-grid {
-  display: grid;
-  place-items: center;
-  grid-template-columns: repeat(auto-fit, minmax(min(50%, 14rem), 2fr));
+  display: flex;
+  flex-direction: column;
 
-  justify-self: center;
-
-  width: 50%;
+  align-items: center;
 
   margin-top: 0.8rem;
-
-  justify-content: center;
 
   gap: 0.5rem;
 }
