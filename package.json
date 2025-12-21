@@ -24,6 +24,7 @@
     "@iconify-json/ic": "^1.2.2",
     "@iconify-json/uil": "^1.2.3",
     "@vueuse/core": "^14.0.0",
-    "@vueuse/nuxt": "14.0.0"
+    "@vueuse/nuxt": "14.0.0",
+    "baseline-browser-mapping": "^2.9.11"
   }
 }
