@@ -19,12 +19,12 @@ defineProps({
 
   height: {
     type: String,
-    default: 32
+    default: "32"
   },
 
   width: {
     type: String,
-    default: 32
+    default: "32"
   }
 })
 </script>
