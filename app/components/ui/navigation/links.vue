@@ -21,11 +21,11 @@ nav {
   display: flex;
   flex-direction: row;
 
-  align-items: center;
-
   text-transform: uppercase;
 
-  margin-right: clamp(0.5rem, 4vw, 1.3rem);
+  margin-right: clamp(0.5rem, 4vw, 3.4rem);
+
+  max-height: 80%;
 }
 
 .link {
@@ -40,7 +40,7 @@ nav {
 }
 
 .link > span {
-  padding: 0.5rem;
+  padding: 0.4rem;
 }
 
 .link:hover {
