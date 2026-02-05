@@ -1,9 +1,17 @@
 <script setup lang="ts">
+defineProps({
+  current: {
+    type: String,
+    required: false,
+    default: ''
+  }
+})
 </script>
+
 <template>
   <nav>
     <div class="links">
-      <NuxtLink to="/" class="link"><span>Home</span></NuxtLink>
+      <NuxtLink to="/" class="link"><span :class="{ 'is-empty': current === '' }">Home</span></NuxtLink>
       <NuxtLink to="/vote" class="link"><span>Vote</span></NuxtLink>
       <!--<NuxtLink to="/history" class="link">History</NuxtLink>-->
     </div>
@@ -15,6 +23,12 @@ nav {
   display: flex;
   justify-content: flex-end;
   flex: 1;
+}
+
+.is-empty:before {
+  background-color: red;
+
+  width: 10px;
 }
 
 .links {
@@ -37,6 +51,10 @@ nav {
 
   font-size: 0.9rem;
   font-weight: bold;
+}
+
+.link:before {
+  background: red;
 }
 
 .link > span {

@@ -48,7 +48,11 @@ useHead({
   </div>
 </template>
 
-<style scoped>
+<style>
+body {
+  font-family: var(--font-family-serif), serif;
+}
+
 .layout {
   display: flex;
   flex-direction: column;

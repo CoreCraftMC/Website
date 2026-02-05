@@ -3,6 +3,15 @@
     --secondary-body: #273644; /* used for secondary bg */
     --darker-body: #202a32; /* used for darker bg */
 
+    --secondary-color: #ea3a5e;
+
+    --primary-light-body: #ffffff;
+    --primary-light-text-body: #000000;
+
+    --primary-dark-body: #1a242d; /* used for background */
+    --tertiary-dark-body: #273644; /* used for secondary bg */
+    --secondary-dark-body: #202a32; /* used for darker bg */
+
     --button-color: #ea3a5e; /* used for buttons */
 
     --hover-color: #ea3a5e; /* used for border on hover */
@@ -24,10 +33,10 @@ html, body {
     padding: 0;
 }
 
-body {
+/**body {
     background-color: var(--background-body);
 
     font-family: var(--font-family-serif), serif;
 
     color: var(--text-main);
-}
+}**/
