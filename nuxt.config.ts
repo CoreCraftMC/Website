@@ -47,7 +47,13 @@ export default defineNuxtConfig({
 
     viewport: {
         breakpoints: {
+            desktop: 1024,
             tablet: 768
+        },
+
+        defaultBreakpoints: {
+            desktop: 'desktop',
+            mobile: 'mobile'
         }
     },
 
