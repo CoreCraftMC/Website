@@ -2,6 +2,17 @@
 import Header from "@/components/ui/header.vue";
 import Footer from "@/components/ui/footer.vue";
 
+import { useDark } from "@vueuse/core";
+
+const isDark = useDark(
+    {
+      selector: "body",
+      attribute: "theme",
+      valueDark: "custom-dark",
+      valueLight: "custom-light"
+    }
+);
+
 const props = defineProps({
   pageTitle: {
     type: String,
@@ -49,7 +60,14 @@ useHead({
 </template>
 
 <style>
+[theme="custom-dark"] {
+  background: #16171d;
+  color: #fff;
+}
+
 body {
+  background-color: var(--primary-light-body);
+
   font-family: var(--font-family-serif), serif;
 }
 

@@ -60,6 +60,7 @@ export default defineNuxtConfig({
     modules: [
         '@nuxtjs/sitemap',
         '@nuxtjs/robots',
+        '@nuxt/content',
         '@nuxt/image',
         '@nuxt/icon',
         '@vueuse/nuxt',
