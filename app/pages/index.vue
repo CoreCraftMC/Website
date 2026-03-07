@@ -30,7 +30,6 @@ import Layout from "~/layouts/layout.vue";
 }
 
 .server {
-  border-color: var(--button-color);
   border-radius: 30px;
   border-style: solid;
 

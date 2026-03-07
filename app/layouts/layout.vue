@@ -1,17 +1,12 @@
-<script setup>
+<script setup lang="ts">
 import Header from "@/components/ui/header.vue";
 import Footer from "@/components/ui/footer.vue";
 
-import { useDark } from "@vueuse/core";
+import { useColorMode } from "@vueuse/core";
 
-const isDark = useDark(
-    {
-      selector: "body",
-      attribute: "theme",
-      valueDark: "custom-dark",
-      valueLight: "custom-light"
-    }
-);
+useColorMode({
+  initialValue: "dark",
+})
 
 const props = defineProps({
   pageTitle: {
@@ -60,15 +55,10 @@ useHead({
 </template>
 
 <style>
-[theme="custom-dark"] {
-  background: #16171d;
-  color: #fff;
-}
+.dark body {
+  background-color: var(--default-background-body);
 
-body {
-  background-color: var(--primary-light-body);
-
-  font-family: var(--font-family-serif), serif;
+  color: white;
 }
 
 .layout {
