@@ -1,7 +1,5 @@
 <script setup>
 import Layout from "~/layouts/layout.vue";
-
-import Social from "~/components/buttons/social.vue";
 </script>
 
 <template>
@@ -64,4 +62,22 @@ import Social from "~/components/buttons/social.vue";
 .subtext::after {
   content: 'Craft';
 }
+
+/**.servers {
+  display: grid;
+  padding-top: 1.2rem;
+  gap: 0.8rem;
+}
+
+.server {
+  border-radius: 30px;
+  border-style: solid;
+
+  width: 20rem;
+  height: 7.5rem;
+
+  font-size: 0.8rem;
+
+  text-align: center;
+}**/
 </style>
