@@ -1,4 +1,24 @@
 <script setup lang="ts">
+import Button from "@/components/buttons/custom/button.vue";
+
+import { useClipboard } from '@vueuse/core'
+
+const message = ref('PLAY.CORECRAFT.ME')
+const source = ref('Clipboard')
+
+const { copy } = useClipboard({ source })
+
+function updateMessage(text: string) {
+  message.value = text
+}
+
+function updateName(text: string) {
+  updateMessage(text)
+
+  setTimeout(() => {
+    updateMessage('PLAY.CORECRAFT.ME')
+  }, 2000)
+}
 /**import { useColorMode } from '@vueuse/core'
 
 const mode = useColorMode()
@@ -13,7 +33,9 @@ const toggle = () => {
 <template>
   <div class="container">
     <div class="left-grid">
-      <Icon name="material-symbols:menu" class="icon disabled"/>
+      <Button @click="copy(`play.corecraft.me`); updateName(`COPIED TO CLIPBOARD!`)" class="button" :button-text="message" font-size="0.8rem" height="1.7rem" width="10rem"/>
+
+      <!--<Icon name="material-symbols:menu" class="icon disabled"/>-->
     </div>
 
     <div class="navigation-grid">
@@ -25,8 +47,6 @@ const toggle = () => {
 
       <NuxtLink to="https://corecraft.tebex.io/" class="link text">Store</NuxtLink>
       <NuxtLink to="/vote" class="link text">Vote</NuxtLink>
-
-      <!--<NuxtLink to="/history" class="link">History</NuxtLink>-->
     </div>
 
     <div class="right-grid">
@@ -67,6 +87,19 @@ const toggle = () => {
   gap: 0.9rem;
 
   width: 50%;
+}
+
+.container > .left-grid > .button {
+  background: linear-gradient(-85deg, var(--default-secondary-body) 35%, var(--default-button));
+
+  border-radius: 0.5rem;
+  border: 0.02rem none;
+
+  margin-left: 0.8rem;
+
+  width: 0.4rem;
+
+  display: flex;
 }
 
 .container > .left-grid {
@@ -120,5 +153,9 @@ const toggle = () => {
 
 .disabled:hover {
   color: currentColor;
+}
+
+.ip-button:hover {
+  cursor: pointer;
 }
 </style>
