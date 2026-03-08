@@ -19,11 +19,11 @@ const toggle = () => {
     <div class="navigation-grid">
       <NuxtLink to="/" class="link text">Home</NuxtLink>
 
-      <NuxtLink to="/" class="link text disabled">Staff</NuxtLink>
+      <NuxtLink to="" class="link text disabled">Staff</NuxtLink>
 
       <NuxtImg class="avatar" src="logo.png" alt="Logo" width="54" height="54" style="border-radius: 3rem"/>
 
-      <NuxtLink to="/" class="link text disabled">Store</NuxtLink>
+      <NuxtLink to="https://corecraft.tebex.io/" class="link text">Store</NuxtLink>
       <NuxtLink to="/vote" class="link text">Vote</NuxtLink>
 
       <!--<NuxtLink to="/history" class="link">History</NuxtLink>-->
