@@ -2,11 +2,11 @@
 import Header from "@/components/ui/header.vue";
 import Footer from "@/components/ui/footer.vue";
 
-import { useColorMode } from "@vueuse/core";
+/**import { useColorMode } from "@vueuse/core";
 
 useColorMode({
   initialValue: "dark",
-})
+})**/
 
 const props = defineProps({
   pageTitle: {
@@ -55,11 +55,11 @@ useHead({
 </template>
 
 <style>
-.dark body {
+/**.dark body {
   background-color: var(--default-background-body);
 
   color: white;
-}
+}**/
 
 .layout {
   display: flex;

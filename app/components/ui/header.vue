@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useColorMode } from '@vueuse/core'
+/**import { useColorMode } from '@vueuse/core'
 
 const mode = useColorMode()
 
@@ -7,7 +7,7 @@ const isDark = computed(() => mode.value === 'dark');
 
 const toggle = () => {
   mode.value = isDark.value ? 'light' : 'dark';
-};
+};**/
 </script>
 
 <template>

@@ -25,4 +25,6 @@ html, body {
 body {
     background-color: var(--default-background-body);
     font-family: "Montserrat", serif;
+
+    color: white;
 }
