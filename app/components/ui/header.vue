@@ -34,18 +34,15 @@ const toggle = () => {
 
       <span class="text disabled" style="padding-right: 0.4rem;">Sign In</span>
 
-      <NuxtLink to="https://discord.gg/w7yCw4M9za" class="link"><Icon class="icon" name="ic:baseline-discord"/></NuxtLink>
-      <NuxtLink to="https://twitter.com/CoreCraft_NW" class="link"><Icon class="icon" name="mdi:twitter"/></NuxtLink>
-      <NuxtLink to="https://www.youtube.com/@CoreCraftNetwork" class="link"><Icon class="icon" name="mdi:youtube"/></NuxtLink>
       <Icon name="material-symbols:moon-stars" class="icon disabled"/>
     </div>
   </div>
 
-  <!--<div class="secondary-container">
+  <div class="secondary-container">
     <NuxtLink to="https://discord.gg/w7yCw4M9za" class="link"><Icon class="icon" name="ic:baseline-discord"/></NuxtLink>
     <NuxtLink to="https://twitter.com/CoreCraft_NW" class="link"><Icon class="icon" name="mdi:twitter"/></NuxtLink>
     <NuxtLink to="https://www.youtube.com/@CoreCraftNetwork" class="link"><Icon class="icon" name="mdi:youtube"/></NuxtLink>
-  </div>-->
+  </div>
 </template>
 
 <style scoped>
@@ -86,6 +83,18 @@ const toggle = () => {
   gap: 0.4rem;
 
   width: 25%;
+}
+
+.secondary-container {
+  display: flex;
+  place-items: center;
+  justify-content: center;
+
+  padding-top: 0.7rem;
+
+  gap: 1.2rem;
+
+  padding-bottom: 0.8rem;
 }
 
 .link {

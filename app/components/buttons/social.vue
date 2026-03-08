@@ -40,6 +40,6 @@ defineProps({
 }
 
 .button:hover {
-  color: var(--button-color);
+  color: var(--default-button);
 }
 </style>

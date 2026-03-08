@@ -1,10 +1,17 @@
 <script setup>
 import Layout from "~/layouts/layout.vue";
+
+import Social from "~/components/buttons/social.vue";
 </script>
 
 <template>
   <Layout page-title="CoreCraft | Home" page-description="CoreCraft is modern Minecraft server where you can interact with other players, bring your friends, and climb your way to the top of the server. Don't be shy!">
     <div class="container">
+      <div class="info">
+        <span class="title">Welcome to <span class="subtext"></span></span>
+
+        <p>A word from our sponsor! Testing... testing, is this thing on? If it isn't, oh well. If you are reading this.. It must work!</p>
+      </div>
       <!--<div class="servers">
         <div class="server">
           <h1>Prison</h1>
@@ -23,21 +30,38 @@ import Layout from "~/layouts/layout.vue";
 </template>
 
 <style scoped>
-.servers {
+.container {
   display: flex;
+  flex-direction: column;
 
-  width: 50%;
+  place-items: center;
+
+  padding-top: 0.3rem;
+
+  width: 100%;
 }
 
-.server {
-  border-radius: 30px;
+.info {
+  border-color: white;
   border-style: solid;
-
-  width: 20rem;
-  height: 7.5rem;
-
-  font-size: 0.8rem;
+  box-sizing: border-box;
+  padding: 0.7rem;
 
   text-align: center;
+}
+
+.title {
+  font-weight: bold;
+
+  font-size: clamp(1.3rem, 3vw, 2rem);
+}
+
+.subtext::before {
+  content: 'Core';
+  color: var(--default-button);
+}
+
+.subtext::after {
+  content: 'Craft';
 }
 </style>
