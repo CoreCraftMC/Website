@@ -13,12 +13,14 @@ useHead({
   <div class="layout">
     <Header/>
 
-    <div class="container">
-      <NuxtImg class="avatar" src="error.png" alt="Error" width="96" height="96"/>
+    <div class="main">
+      <div class="container">
+        <NuxtImg class="avatar" src="error.png" alt="Error" width="96" height="96"/>
 
-      <span>You sure you know where you are going? Do you need a map?</span>
+        <span>You sure you know where you are going? Do you need a map?</span>
 
-      <button @click="handleError">Go Back</button>
+        <button @click="handleError">Go Back</button>
+      </div>
     </div>
 
     <Footer/>
@@ -28,7 +30,7 @@ useHead({
 <style scoped>
 .layout {
   display: flex;
-  flex-direction: column;
+  place-items: center;
 
   min-height: 100vh;
   max-width: var(--layout-wrap);
@@ -36,52 +38,55 @@ useHead({
   user-select: none;
 }
 
-.container {
+.main {
   display: flex;
-  flex-direction: column;
-  flex: 1;
-
-  gap: 1.2rem;
 
   justify-content: center;
-  align-items: center;
-  text-align: center;
+  place-items: center;
 
-  margin: 0 auto;
+  width: 100%;
 
-  width: 65%;
+  gap: 0.8rem;
+}
 
-  background-color: var(--secondary-body);
+.main > .container {
+  display: flex;
+  place-items: center;
+
+  flex-direction: column;
+
+  gap: 2.5rem;
+
+  width: 50%;
 }
 
 .avatar {
-  justify-content: flex-end;
-  display: flex;
-
-  height: clamp(1.4rem, 20vw + 1.4rem, 2.5rem);
+  height: clamp(1.4rem, 20vw + 1.4rem, 5.5rem);
 }
 
 button {
-  background-color: var(--button-color);
+  background-color: var(--default-button);
+
   border-style: solid;
-  border-width: 1px;
-  border-radius: 25px;
+  border-width: 0.06rem;
+  border-radius: 1.5rem;
+  border-color: transparent;
 
-  height: 2.6em;
-  width: 7em;
+  height: 1.9rem;
+  width: 5.5rem;
 
-  color: var(--text-main);
+  color: var(--default-text);
 }
 
 button:hover {
-  border-color: var(--button-color);
+  border-color: var(--default-button);
   border-style: solid;
-  border-width: 1px;
-  border-radius: 25px;
+  border-width: 0.06rem;
+  border-radius: 1.5rem;
 
   background-color: transparent;
 
-  color: var(--text-main);
+  color: var(--default-text);
 
   cursor: pointer;
 }
