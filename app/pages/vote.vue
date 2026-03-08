@@ -84,7 +84,7 @@ const to_be_decided = ref('Unknown')
 
   border-radius: 0.4rem;
 
-  background-color: var(--button-color);
+  background-color: var(--default-button);
 
   font-size: clamp(0.8rem, 1.3vw, 0.65rem);
 
@@ -99,7 +99,7 @@ const to_be_decided = ref('Unknown')
 }
 
 .vote-item:hover {
-  border-color: var(--button-color);
+  border-color: var(--default-button);
   border-style: solid;
   border-width: 1px;
   border-radius: 0.4rem;

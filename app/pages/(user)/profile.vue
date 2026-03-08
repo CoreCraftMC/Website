@@ -73,7 +73,7 @@ import Layout from "@/layouts/layout.vue";
 }
 
 .about-me {
-  background-color: var(--secondary-body);
+  background-color: var(--default-secondary-body);
 
   height: 10em;
 
@@ -81,7 +81,7 @@ import Layout from "@/layouts/layout.vue";
 }
 
 .about-header {
-  background-color: var(--darker-body);
+  background-color: var(--default-darker-body);
 
   padding-top: 0.6rem;
   padding-bottom: 0.8rem;
