@@ -24,7 +24,7 @@ html, body {
 
 body {
     background-color: var(--default-background-body);
-    font-family: "Montserrat", serif;
+    font-family: var(--font-family-serif), serif;
 
     color: white;
 }
