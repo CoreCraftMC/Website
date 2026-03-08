@@ -12,27 +12,36 @@ const toggle = () => {
 
 <template>
   <div class="container">
-    <Icon name="material-symbols:menu" class="icon" style="cursor: not-allowed"></Icon>
+    <div class="left-grid">
+      <Icon name="material-symbols:menu" class="icon disabled"/>
+    </div>
 
     <div class="navigation-grid">
-      <span class="text" style="cursor: pointer">Home</span>
-      <span class="text" style="cursor: not-allowed">Staff</span>
+      <NuxtLink to="/" class="link text">Home</NuxtLink>
+
+      <NuxtLink to="/" class="link text disabled">Staff</NuxtLink>
 
       <NuxtImg class="avatar" src="logo.png" alt="Logo" width="54" height="54" style="border-radius: 3rem"/>
 
-      <span class="text" style="cursor: not-allowed">Store</span>
-      <span class="text" style="cursor: not-allowed">Vote</span>
+      <NuxtLink to="/" class="link text disabled">Store</NuxtLink>
+      <NuxtLink to="/" class="link text disabled">Vote</NuxtLink>
+
+      <!--<NuxtLink to="/history" class="link">History</NuxtLink>-->
     </div>
 
     <div class="right-grid">
-      <Icon :name="mode === 'dark' ? 'material-symbols:moon-stars' : 'material-symbols:clear-day-rounded'" class="icon" @click="toggle()"/>
+      <!--<Icon :name="mode === 'dark' ? 'material-symbols:moon-stars' : 'material-symbols:clear-day-rounded'" class="icon"/>-->
+
+      <span class="text disabled">Sign In</span>
+
+      <Icon name="material-symbols:moon-stars" class="icon disabled"/>
     </div>
   </div>
 
   <div class="secondary-container">
-    <Icon class="icon" name="ic:baseline-discord"/>
-    <Icon class="icon" name="mdi:twitter"/>
-    <Icon class="icon" name="mdi:youtube"/>
+    <NuxtLink to="https://discord.gg/w7yCw4M9za" class="link"><Icon class="icon" name="ic:baseline-discord"/></NuxtLink>
+    <NuxtLink to="https://twitter.com/CoreCraft_NW" class="link"><Icon class="icon" name="mdi:twitter"/></NuxtLink>
+    <NuxtLink to="https://www.youtube.com/@CoreCraftNetwork" class="link"><Icon class="icon" name="mdi:youtube"/></NuxtLink>
   </div>
 </template>
 
@@ -43,7 +52,7 @@ const toggle = () => {
 
   height: 4rem;
 
-  box-shadow: 0.0rem 0.1rem rgba(0, 0, 0, 0.2);
+  box-shadow: 0.0rem 0.1rem rgba(255, 255, 255, 0.6);
 
   width: 100%;
 }
@@ -57,7 +66,11 @@ const toggle = () => {
 
   gap: 0.9rem;
 
-  width: 100%;
+  width: 50%;
+}
+
+.container > .left-grid {
+  width: 25%;
 }
 
 .container > .right-grid {
@@ -69,6 +82,8 @@ const toggle = () => {
   place-items: center;
 
   gap: 1.2rem;
+
+  width: 25%;
 }
 
 .secondary-container {
@@ -79,10 +94,16 @@ const toggle = () => {
   padding-top: 0.7rem;
 
   width: 100%;
+
+  gap: 1.3rem;
+
+  padding-bottom: 0.8rem;
 }
 
-.secondary-container > .icon {
-  padding-left: 1.3rem;
+.link {
+  color: white;
+
+  text-decoration: none;
 }
 
 .icon {
@@ -94,5 +115,13 @@ const toggle = () => {
 
 .icon:hover, .text:hover {
   color: var(--default-button);
+}
+
+.disabled {
+  cursor: not-allowed;
+}
+
+.disabled:hover {
+  color: currentColor;
 }
 </style>
