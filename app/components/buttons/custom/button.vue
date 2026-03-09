@@ -25,6 +25,11 @@ defineProps({
   width: {
     type: String,
     default: "32"
+  },
+
+  cursor: {
+    type: String,
+    default: "auto"
   }
 })
 </script>
@@ -47,5 +52,9 @@ defineProps({
 .button > span {
   font-size: v-bind(fontSize);
   line-height: v-bind(fontSize);
+}
+
+.button:hover {
+  cursor: v-bind(cursor);
 }
 </style>

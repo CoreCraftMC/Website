@@ -33,7 +33,7 @@ const toggle = () => {
 <template>
   <div class="container">
     <div class="left-grid">
-      <Button @click="copy(`play.corecraft.me`); updateName(`COPIED TO CLIPBOARD!`)" class="button" :button-text="message" font-size="0.8rem" height="1.7rem" width="10rem"/>
+      <Button @click="copy(`play.corecraft.me`); updateName(`COPIED TO CLIPBOARD!`)" class="button" :button-text="message" font-size="0.8rem" height="1.7rem" width="10rem" cursor="pointer"/>
 
       <!--<Icon name="material-symbols:menu" class="icon disabled"/>-->
     </div>
@@ -153,9 +153,5 @@ const toggle = () => {
 
 .disabled:hover {
   color: currentColor;
-}
-
-.ip-button:hover {
-  cursor: pointer;
 }
 </style>
