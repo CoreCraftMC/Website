@@ -6,23 +6,19 @@ const to_be_decided = ref('Unknown')
 
 <template>
   <Layout page-title="CoreCraft | Vote" page-description="Shows active vote sites with information about any vote rewards">
-    <div class="title">
-      <h1>Vote to support the server!</h1>
-    </div>
+    <div class="container">
+      <h1 class="title">Vote to support the server!</h1>
 
-    <div class="vote-container">
-      <div class="vote-rewards">
-        <h1 class="vote-rewards-title">Vote Rewards</h1>
-        <h2 class="vote-rewards-description">For every vote, you will automatically receive 1x Vote Key and 5 Coins, <br> In addition, at the end of every month. the 3 players with the highest votes will receive the following rewards. <br>
+      <div class="vote-rewards-grid">
+        <h2 class="title">Vote Rewards</h2>
+        <h3 class="description">For every vote, you will automatically receive 1x Vote Key and 5 Coins, <br> In addition, at the end of every month. the 3 players with the highest votes will receive the following rewards. <br>
           <br> Rewards: <br> 1) 500 Coins <br> 2) 25 Vote Keys <br> 3) 100k In-Game Cash
-        </h2>
+        </h3>
       </div>
 
       <div class="vote-grid">
-        <NuxtLink to="https://www.planetminecraft.com/server/corecraft-pvp-152/" style="text-decoration: none">
-          <div class="vote-item">
-            <span><Icon name="mdi:external-link" class="icon"/>PlanetMinecraft</span>
-          </div>
+        <NuxtLink to="https://www.planetminecraft.com/server/corecraft-pvp-152/" class="vote-item">
+          <span class="icon"><Icon name="mdi:external-link"/>PlanetMinecraft</span>
         </NuxtLink>
 
         <div v-text="to_be_decided" class="unavailable"/>
@@ -31,54 +27,71 @@ const to_be_decided = ref('Unknown')
         <div v-text="to_be_decided" class="unavailable"/>
         <div v-text="to_be_decided" class="unavailable"/>
       </div>
+
+      <div class="vote-lb">
+        <div class="vote-header">
+          <h2>Top 5 Voting Players</h2>
+
+          <span>Monthly</span>
+          <span>Weekly</span>
+        </div>
+
+        <div class="vote-users">
+          <span class="vote-user-2 vote-user">1. ryderbelserion 120 votes</span>
+          <span class="vote-user-2 vote-user">2. Violators 50 votes</span>
+          <span class="vote-user-2 vote-user">3. PugsForLife 37 votes</span>
+          <span class="vote-user-2 vote-user">4. Ashrune 20 votes</span>
+          <span class="vote-user-2 vote-user">5. Rukkhadevata 10 votes</span>
+        </div>
+      </div>
     </div>
   </Layout>
 </template>
 
 <style scoped>
-.title {
-  width: 100%;
+.container {
+  display: grid;
+  grid-template-areas:
+   "title title"
+   "rewards links"
+   "leaderboards leaderboards";
+   ;
+}
 
-  margin: 0 auto;
+.container > .title {
+  grid-area: title;
 
   font-size: clamp(1rem, 0.8vw + 1.4rem, 2.5rem);
 
   text-align: center;
 }
 
-.vote-rewards {
-  background-color: #273644;
-
-  border-radius: 10px;
-
-  margin: 0 auto;
-
-  padding: min(0.9rem, 8%);
-
-  max-width: 55%;
-
-  font-size: clamp(0.50rem, 1.3vw + 0.5rem, 0.60rem);
-
-  align-content: center;
+.container > .vote-rewards-grid {
+  place-items: center;
   text-align: center;
+
+  background-color: var(--default-secondary-body);
+  border-radius: 0.5rem;
+
+  width: 70%;
 }
 
-.vote-grid {
-  display: flex;
-  flex-direction: column;
+.container > .vote-grid {
+  display: grid;
+  grid-template-columns: 2fr 2fr 2fr;
 
-  align-items: center;
+  background-color: var(--default-secondary-body);
+  border-radius: 0.5rem;
 
-  margin-top: 0.8rem;
+  place-items: center;
 
-  gap: 0.5rem;
+  grid-area: links;
 }
 
-.vote-item, .unavailable {
+.container > .vote-grid > .vote-item, .unavailable {
   height: clamp(2rem, 4vw, 2.5rem);
-  width: 10rem;
 
-  margin-top: 1.8rem;
+  width: 75%;
 
   color: white;
 
@@ -86,7 +99,7 @@ const to_be_decided = ref('Unknown')
 
   background-color: var(--default-button);
 
-  font-size: clamp(0.8rem, 1.3vw, 0.65rem);
+  font-size: clamp(0.4rem, 1.3vw, 1.1rem);
 
   text-decoration: none;
 
@@ -94,11 +107,7 @@ const to_be_decided = ref('Unknown')
   place-items: center;
 }
 
-.unavailable:hover {
-  cursor: not-allowed;
-}
-
-.vote-item:hover {
+.container > .vote-grid > .vote-item:hover {
   border-color: var(--default-button);
   border-style: solid;
   border-width: 1px;
@@ -109,10 +118,38 @@ const to_be_decided = ref('Unknown')
   cursor: pointer;
 }
 
-.icon {
+.container > .vote-lb {
+
+}
+
+.container > .vote-lb > .vote-header {
+  text-align: center;
+}
+
+.container > .vote-lb > .vote-users {
+  flex-direction: column;
   display: flex;
-  float: left;
-  margin-top: 0.05rem;
-  margin-right: 0.2rem;
+  place-items: center;
+
+  width: 100%;
+
+  gap: 1.3rem;
+}
+
+.container > .vote-lb > .vote-users > .vote-user {
+  box-shadow: 0.0rem 0.1rem rgba(255, 255, 255, 0.6);
+}
+
+.container > .vote-grid > .vote-item > .icon {
+  place-items: center;
+  display: flex;
+}
+
+.container > .vote-grid > .unavailable {
+  cursor: not-allowed;
+}
+
+.container > .vote-lb {
+  grid-area: leaderboards;
 }
 </style>
