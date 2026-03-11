@@ -21,11 +21,7 @@ const to_be_decided = ref('Unknown')
           <span class="icon"><Icon name="mdi:external-link"/>PlanetMinecraft</span>
         </NuxtLink>
 
-        <div v-text="to_be_decided" class="unavailable"/>
-        <div v-text="to_be_decided" class="unavailable"/>
-        <div v-text="to_be_decided" class="unavailable"/>
-        <div v-text="to_be_decided" class="unavailable"/>
-        <div v-text="to_be_decided" class="unavailable"/>
+        <!--<div v-text="to_be_decided" class="unavailable"/>-->
       </div>
 
       <div class="vote-lb">
@@ -53,8 +49,8 @@ const to_be_decided = ref('Unknown')
   display: grid;
   grid-template-areas:
    "title title"
-   "rewards links"
-   "leaderboards leaderboards";
+   "rewards leaderboards"
+   "links placeholder";
    ;
 }
 
@@ -77,21 +73,25 @@ const to_be_decided = ref('Unknown')
 }
 
 .container > .vote-grid {
-  display: grid;
-  grid-template-columns: 2fr 2fr 2fr;
+  display: flex;
+  flex-direction: column;
 
-  background-color: var(--default-secondary-body);
   border-radius: 0.5rem;
 
   place-items: center;
 
   grid-area: links;
+
+  gap: 0.8rem;
+  width: 70%;
+
+  padding-top: 2rem;
 }
 
 .container > .vote-grid > .vote-item, .unavailable {
   height: clamp(2rem, 4vw, 2.5rem);
 
-  width: 75%;
+  width: 30%;
 
   color: white;
 
@@ -143,6 +143,7 @@ const to_be_decided = ref('Unknown')
 .container > .vote-grid > .vote-item > .icon {
   place-items: center;
   display: flex;
+  gap: 0.2rem;
 }
 
 .container > .vote-grid > .unavailable {
