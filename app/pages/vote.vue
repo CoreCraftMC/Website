@@ -1,5 +1,7 @@
 <script setup>
 import Layout from "@/layouts/layout.vue";
+import Button from "~/components/buttons/custom/button.vue";
+import VoteGrid from "~/components/vote/votegrid.vue";
 
 const to_be_decided = ref('Unknown')
 </script>
@@ -9,7 +11,9 @@ const to_be_decided = ref('Unknown')
     <div class="container">
       <h1 class="title">Vote to support the server!</h1>
 
-      <div class="vote-rewards-grid">
+      <VoteGrid/>
+
+      <!--<div class="vote-rewards-grid">
         <h2 class="title">Vote Rewards</h2>
         <h3 class="description">For every vote, you will automatically receive 1x Vote Key and 5 Coins, <br> In addition, at the end of every month. the 3 players with the highest votes will receive the following rewards. <br>
           <br> Rewards: <br> 1) 500 Coins <br> 2) 25 Vote Keys <br> 3) 100k In-Game Cash
@@ -21,7 +25,7 @@ const to_be_decided = ref('Unknown')
           <span class="icon"><Icon name="mdi:external-link"/>PlanetMinecraft</span>
         </NuxtLink>
 
-        <!--<div v-text="to_be_decided" class="unavailable"/>-->
+       <div v-text="to_be_decided" class="unavailable"/>
       </div>
 
       <div class="vote-lb">
@@ -39,7 +43,7 @@ const to_be_decided = ref('Unknown')
           <span class="vote-user-2 vote-user">4. Ashrune 20 votes</span>
           <span class="vote-user-2 vote-user">5. Rukkhadevata 10 votes</span>
         </div>
-      </div>
+      </div>-->
     </div>
   </Layout>
 </template>
@@ -47,22 +51,32 @@ const to_be_decided = ref('Unknown')
 <style scoped>
 .container {
   display: grid;
+
+  grid-template-areas:
+      "title title"
+      "vote vote"
+  ;
+
+  /**display: grid;
   grid-template-areas:
    "title title"
    "rewards leaderboards"
    "links placeholder";
-   ;
+   ;**/
 }
 
 .container > .title {
   grid-area: title;
+  text-align: center;
+
+  /**grid-area: title;
 
   font-size: clamp(1rem, 0.8vw + 1.4rem, 2.5rem);
 
-  text-align: center;
+  text-align: center;**/
 }
 
-.container > .vote-rewards-grid {
+/**.container > .vote-rewards-grid {
   place-items: center;
   text-align: center;
 
@@ -152,5 +166,5 @@ const to_be_decided = ref('Unknown')
 
 .container > .vote-lb {
   grid-area: leaderboards;
-}
+}**/
 </style>
