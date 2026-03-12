@@ -68,7 +68,7 @@ useHead({
 
   margin: 0 auto;
 
-  min-height: 100dvh;
+  min-height: 100svh;
   max-width: var(--layout-wrap);
 
   user-select: none;
