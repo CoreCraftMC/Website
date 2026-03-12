@@ -1,52 +1,99 @@
-<script setup lang="ts">
+<script setup lang='ts'>
 defineProps({
-  buttonText: {
+  text: {
     type: String,
-    required: false,
-    default: ''
+    default: '',
+    required: true
   },
 
-  hasBorder: {
+  color: {
+    type: String,
+    default: '',
+    required: false
+  },
+
+  isLink: {
     type: Boolean,
     default: false
+  },
+  
+  url: {
+    type: String,
+    default: '',
+    required: false
   },
 
   fontSize: {
     type: String,
-    default: '1.2rem',
+    default: '1rem',
     required: false
   },
 
   height: {
     type: String,
-    default: "32"
+    default: '2rem',
+    required: false
   },
 
   width: {
     type: String,
-    default: "32"
+    default: '2rem',
+    required: false
   },
 
   cursor: {
     type: String,
-    default: "auto"
+    default: 'auto',
+    required: false
+  },
+
+  background: {
+    type: String,
+    default: 'transparent',
+    required: false
   }
 })
 </script>
 
 <template>
-  <div class="button">
-    <span>{{ buttonText }}</span>
+  <div class='button' v-if='isLink'>
+    <NuxtLink :to=url class="link">
+      <span>{{ text }}</span>
+    </NuxtLink>
+  </div>
+
+  <div class='button' v-else>
+    <span>{{ text }}</span>
   </div>
 </template>
 
 <style scoped>
+/*
+  Link related content
+*/
+
+.link {
+  text-decoration: none;
+}
+
+span {
+  font-size: v-bind(fontSize);
+  color: v-bind(color);
+}
+
 .button {
   min-height: v-bind(height);
   min-width: v-bind(width);
 
+  display: flex;
+
   justify-content: center;
   align-items: center;
+
+  background-color: v-bind(background);
+  /*border-radius: v-bind(borderRadius);*/
+
+  font-size: clamp(0.5rem, 1.3vw, 1rem);
 }
 
 .button > span {
@@ -56,5 +103,12 @@ defineProps({
 
 .button:hover {
   cursor: v-bind(cursor);
+
+  /*border-radius: v-bind(borderRadius);
+  border-style: v-bind(borderStyle);
+  border-width: v-bind(borderWidth);
+  border-color: v-bind(borderColor);
+
+  background: transparent;*/
 }
 </style>

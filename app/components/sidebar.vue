@@ -12,7 +12,7 @@
   width: 2.813rem;
   max-width: 4.063rem;
 
-  background-color: var(--secondary-body);
+  background-color: var(--default-secondary-body);
 
   flex-direction: column;
   display: flex;
@@ -34,6 +34,6 @@
 }
 
 .button:hover {
-  color: var(--button-color);
+  color: var(--default-button);
 }
 </style>
