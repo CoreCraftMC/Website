@@ -13,6 +13,32 @@ const to_be_decided = ref('Unknown')
 
       <VoteGrid/>
 
+      <div class="top-voters">
+        <span class="vote-user-2 vote-user">1. ryderbelserion 120 votes</span>
+        <span class="vote-user-2 vote-user">2. Violators 50 votes</span>
+        <span class="vote-user-2 vote-user">3. PugsForLife 37 votes</span>
+        <span class="vote-user-2 vote-user">4. Ashrune 20 votes</span>
+        <span class="vote-user-2 vote-user">5. Rukkhadevata 10 votes</span>
+      </div>
+
+      <div class="vote-rewards">
+        <div class="per-vote">
+          <span>Per Vote</span>
+          <ul>
+            <li>1x Vote Key</li>
+            <li>5 Coins</li>
+          </ul>
+        </div>
+        <div class="monthly-vote">
+          <span>Monthly Vote</span>
+          <ul>
+            <li>25x Vote Keys</li>
+            <li>100k In-game Cash</li>
+            <li>500 Coins</li>
+          </ul>
+        </div>
+      </div>
+
       <!--<div class="vote-rewards-grid">
         <h2 class="title">Vote Rewards</h2>
         <h3 class="description">For every vote, you will automatically receive 1x Vote Key and 5 Coins, <br> In addition, at the end of every month. the 3 players with the highest votes will receive the following rewards. <br>
