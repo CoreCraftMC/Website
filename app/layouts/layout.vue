@@ -49,9 +49,9 @@ useHead({
     <div class="main">
       <slot></slot>
     </div>
-
-    <Footer/>
   </div>
+
+  <Footer/>
 </template>
 
 <style>
