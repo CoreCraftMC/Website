@@ -1,9 +1,6 @@
 <script setup>
 import Layout from "@/layouts/layout.vue";
-import Button from "~/components/buttons/custom/button.vue";
 import VoteGrid from "~/components/vote/votegrid.vue";
-
-const to_be_decided = ref('Unknown')
 </script>
 
 <template>

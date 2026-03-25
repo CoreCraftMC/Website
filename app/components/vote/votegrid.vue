@@ -1,5 +1,5 @@
 <script lang="ts">
-import {defineComponent} from 'vue'
+import {defineComponent, ref } from 'vue'
 
 import Button from "~/components/buttons/custom/button.vue";
 
@@ -9,18 +9,19 @@ export default defineComponent({
     Button
   }
 })
+
 </script>
 
 <template>
   <div class="vote-container">
     <div class="vote-name">
-      <input type="text" id="name" size="20" placeholder="Enter your player name!" spellcheck="false">
+      <input type="text" id="name" size="20" placeholder="Enter your player name!" spellcheck="false"/>
     </div>
 
     <div class="vote-category">
       <h2 class="category-title">Minecraft</h2>
 
-      <div class="vote-item-container">
+      <div class="vote-wrapper">
         <div class="vote-item">
           <h3 class="vote-title">PlanetMinecraft</h3>
 
@@ -51,7 +52,7 @@ export default defineComponent({
     <div class="vote-category">
       <h2 class="category-title">Discord</h2>
 
-      <div class="vote-item-container">
+      <div class="vote-wrapper">
         <div class="vote-item">
           <h3 class="vote-title">TopG.org</h3>
 
@@ -93,6 +94,34 @@ export default defineComponent({
 }
 
 .vote-category {
+  .vote-wrapper {
+    display: flex;
+    flex-direction: row;
+
+    gap: 22px;
+
+    min-width: 100%;
+  }
+
+  .vote-item {
+    background-color: var(--default-secondary-body);
+
+    width: 100%;
+
+    place-items: center;
+    text-align: center;
+  }
+
+  .vote-title {
+    font-size: 29px;
+  }
+
+  .vote-desc {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
   /**display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   column-gap: 6%;**/
@@ -101,26 +130,8 @@ export default defineComponent({
   flex-direction: column;
   place-items: center;
 
-  width: 30%;
+  min-width: 30%;
 
   gap: 19px;
-}
-
-.vote-item-container {
-  display: flex;
-  flex-direction: row;
-
-  gap: 22px;
-}
-
-.vote-item {
-  background-color: var(--default-secondary-body);
-
-  place-items: center;
-  text-align: center;
-}
-
-.vote-title {
-  font-size: 29px;
 }
 </style>
