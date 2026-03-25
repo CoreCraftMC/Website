@@ -55,12 +55,6 @@ useHead({
 </template>
 
 <style>
-/**.dark body {
-  background-color: var(--default-background-body);
-
-  color: white;
-}**/
-
 .layout {
   display: flex;
   flex-direction: column;
