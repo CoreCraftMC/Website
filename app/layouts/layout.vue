@@ -58,6 +58,7 @@ useHead({
 .layout {
   display: flex;
   flex-direction: column;
+  flex-wrap: wrap;
 
   margin: 0 auto;
 
