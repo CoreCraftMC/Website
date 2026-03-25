@@ -33,7 +33,7 @@ const toggle = () => {
 <template>
   <div class="container">
     <div class="left-grid">
-      <Button @click="copy(`play.corecraft.me`); updateName(`COPIED TO CLIPBOARD!`)" class="button" :text="message" font-size="13px" height="1.7rem" width="10rem" cursor="pointer"/>
+      <Button v-if="$viewport.isGreaterThan('mobile')" @click="copy(`play.corecraft.me`); updateName(`COPIED TO CLIPBOARD!`)" class="button" :text="message" font-size="13px" height="1.7rem" width="10rem" cursor="pointer"/>
 
       <!--<Icon name="material-symbols:menu" class="icon disabled"/>-->
     </div>
