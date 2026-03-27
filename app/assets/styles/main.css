@@ -2,14 +2,27 @@
 @import "tailwindcss/theme.css" layer(theme);
 
 :root {
-  --default-background-body: #1a242d; /* used for background */
-  --default-secondary-body: #273644; /* used for secondary bg */
-  --default-darker-body: #202a32; /* used for darker bg */
-  --default-button: #ea3a5e; /* used for main buttons */
-  --default-text: #fff; /* used for main text */
-
   --light-text: #000000;
   --light-body: #d7d7d4;
+
+  --primary: #ea3a5e;
+  --text: #fff;
+
+  --bg-dark: oklch(0.28 0.02 242);
+  --bg-extra: oklch(0.33 0.03 247);
+  --bg: oklch(0.255 0.02 246);
+
+  --shadow-s: inset 0 1px 2px #ffffff30,
+  0 1px 2px #00000030,
+  0 2px 2px #00000015;
+
+  --shadow-m: inset 0 1px 2px #ffffff30,
+  0 2px 4px #00000030,
+  0 4px 8px #00000015;
+
+  --shadow-l: inset 0 1px 2px #ffffff30,
+  0 4px 6px #00000030,
+  0 6px 10px #00000015;
 
   /* if using scss, you can change this line to: */
   /* $font-family-serif: "Montserrat", serif; */
@@ -30,7 +43,7 @@ html, body {
 }
 
 body {
-  background-color: var(--default-background-body);
+  background-color: var(--bg);
   font-family: var(--font-family-serif), serif;
 
   font-size: 1rem;

@@ -80,7 +80,7 @@ const toggle = () => {
     width: 25%;
 
     .button {
-      background: linear-gradient(-85deg, var(--default-secondary-body) 35%, var(--default-button));
+      background: linear-gradient(-85deg, var(--bg-extra) 35%, var(--primary));
 
       border-radius: 0.5rem;
 
@@ -157,7 +157,7 @@ const toggle = () => {
 }
 
 .icon:hover, .text:hover {
-  color: var(--default-button);
+  color: var(--primary);
 }
 
 .disabled {

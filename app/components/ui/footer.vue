@@ -32,6 +32,6 @@ footer {
 }
 
 .button:hover {
-  color: var(--default-button);
+  color: var(--primary);
 }
 </style>

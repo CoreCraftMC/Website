@@ -43,7 +43,7 @@ import Layout from "@/layouts/layout.vue";
 
 .subtext::before {
   content: 'Core';
-  color: var(--default-button);
+  color: var(--primary);
 }
 
 .subtext::after {
