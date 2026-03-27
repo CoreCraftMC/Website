@@ -1,6 +1,8 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 // noinspection TypeScriptUnresolvedReference
 // noinspection JSUnusedGlobalSymbols
+import tailwindcss from "@tailwindcss/vite";
+
 export default defineNuxtConfig({
     app: {
         head: {
@@ -34,7 +36,13 @@ export default defineNuxtConfig({
 
     ssr: true,
 
-    css: ['~/assets/css/global.css'],
+    css: ['~/assets/styles/main.css'],
+
+    vite: {
+        plugins: [
+            tailwindcss(),
+        ],
+    },
 
     site: {
         url: 'https://corecraft.me',
@@ -66,10 +74,13 @@ export default defineNuxtConfig({
     modules: [
         '@nuxtjs/sitemap',
         '@nuxtjs/robots',
+
         '@nuxt/content',
         '@nuxt/image',
         '@nuxt/icon',
+
         '@vueuse/nuxt',
+
         'nuxt-viewport'
     ]
 })
