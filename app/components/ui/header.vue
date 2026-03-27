@@ -66,7 +66,7 @@ const toggle = () => {
 .container {
   box-shadow: 0.0rem 0.1rem rgba(255, 255, 255, 0.6);
 
-  font-size: clamp(0.8rem, 1.5llvw, 1rem);
+  font-size: clamp(0.8rem, 1.5lvw, 1rem);
 
   display: flex;
 
