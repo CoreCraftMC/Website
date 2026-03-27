@@ -38,7 +38,7 @@ import Layout from "@/layouts/layout.vue";
 .title {
   font-weight: bold;
 
-  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-size: clamp(1.3rem, 3lvw, 2rem);
 }
 
 .subtext::before {

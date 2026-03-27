@@ -66,7 +66,7 @@ const toggle = () => {
 .container {
   box-shadow: 0.0rem 0.1rem rgba(255, 255, 255, 0.6);
 
-  font-size: clamp(0.8rem, 1.5vw, 1rem);
+  font-size: clamp(0.8rem, 1.5llvw, 1rem);
 
   display: flex;
 
@@ -144,8 +144,8 @@ const toggle = () => {
 .icon {
   display: flex;
 
-  height: clamp(1.5rem, 1.4vw, 1.9rem);
-  width: clamp(1.5rem, 1.4vw, 1.9rem);
+  height: clamp(1.5rem, 1.4lvw, 1.9rem);
+  width: clamp(1.5rem, 1.4lvw, 1.9rem);
 }
 
 .link {

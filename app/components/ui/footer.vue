@@ -15,7 +15,7 @@ footer {
   display: flex;
   flex-direction: column;
 
-  font-size: clamp(0.8rem, 1.5vw, 1rem);
+  font-size: clamp(0.8rem, 1.5lvw, 1rem);
 
   border-top: 0.125rem solid rgba(255, 255, 255, 0.6);
 

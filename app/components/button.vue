@@ -93,7 +93,7 @@ span {
   background-color: v-bind(background);
   /*border-radius: v-bind(borderRadius);*/
 
-  font-size: clamp(0.5rem, 1.3vw, 1rem);
+  font-size: clamp(0.5rem, 1.3lvw, 1rem);
 }
 
 .button > span {
