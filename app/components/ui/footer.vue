@@ -1,3 +1,5 @@
+<script setup lang="ts">
+</script>
 <template>
   <footer>
     <NuxtLink to="https://github.com/ryderbelserion" aria-label="corecraft_github"><Icon name="uil:github" class="button"/></NuxtLink>
@@ -13,14 +15,13 @@ footer {
   display: flex;
   flex-direction: column;
 
-  text-align: center;
-  align-self: center;
+  font-size: clamp(0.8rem, 1.5lvw, 1rem);
 
-  font-size: clamp(0.8rem, 1.3vw, 1rem);
+  border-top: 0.125rem solid rgba(255, 255, 255, 0.6);
 
-  margin-top: 1rem;
+  padding-top: 0.5rem;
 
-  width: 100%;
+  place-items: center;
 }
 
 .button {
@@ -31,6 +32,6 @@ footer {
 }
 
 .button:hover {
-  color: var(--button-color);
+  color: var(--primary);
 }
 </style>

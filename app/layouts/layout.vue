@@ -1,6 +1,12 @@
-<script setup>
+<script setup lang="ts">
 import Header from "@/components/ui/header.vue";
 import Footer from "@/components/ui/footer.vue";
+
+/**import { useColorMode } from "@vueuse/core";
+
+useColorMode({
+  initialValue: "dark",
+})**/
 
 const props = defineProps({
   pageTitle: {
@@ -48,7 +54,7 @@ useHead({
   </div>
 </template>
 
-<style scoped>
+<style>
 .layout {
   display: flex;
   flex-direction: column;
@@ -56,7 +62,7 @@ useHead({
 
   margin: 0 auto;
 
-  min-height: 100vh;
+  min-height: 100dvh;
   max-width: var(--layout-wrap);
 
   user-select: none;

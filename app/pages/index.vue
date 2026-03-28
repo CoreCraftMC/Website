@@ -1,6 +1,5 @@
-<script setup lang="ts">
+<script setup>
 import Layout from "@/layouts/layout.vue";
-import Social from "@/components/buttons/social.vue";
 </script>
 
 <template>
@@ -8,8 +7,6 @@ import Social from "@/components/buttons/social.vue";
     <div class="container">
       <div class="info">
         <span class="title">Welcome to <span class="subtext"></span></span>
-
-        <Social flex-type="row"/>
 
         <p>A word from our sponsor! Testing... testing, is this thing on? If it isn't, oh well. If you are reading this.. It must work!</p>
       </div>
@@ -22,8 +19,11 @@ import Social from "@/components/buttons/social.vue";
   display: flex;
   flex-direction: column;
 
-  margin: 0 auto;
-  width: 50%;
+  place-items: center;
+
+  padding-top: 0.3rem;
+
+  width: 100%;
 }
 
 .info {
@@ -38,12 +38,12 @@ import Social from "@/components/buttons/social.vue";
 .title {
   font-weight: bold;
 
-  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-size: clamp(1.3rem, 3lvw, 2rem);
 }
 
 .subtext::before {
   content: 'Core';
-  color: var(--button-color);
+  color: var(--primary);
 }
 
 .subtext::after {

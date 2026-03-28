@@ -13,12 +13,14 @@ useHead({
   <div class="layout">
     <Header/>
 
-    <div class="container">
-      <NuxtImg class="avatar" src="error.png" alt="Error" width="96" height="96"/>
+    <div class="main">
+      <div class="container">
+        <NuxtImg class="avatar" src="error.png" alt="Error" width="96" height="96"/>
 
-      <p>You sure you know where you are going? Do you need a map?</p>
+        <span>You sure you know where you are going? Do you need a map?</span>
 
-      <button @click="handleError">Go Back</button>
+        <button @click="handleError">Go Back</button>
+      </div>
     </div>
 
     <Footer/>
@@ -33,56 +35,70 @@ useHead({
 
   margin: 0 auto;
 
-  min-height: 100vh;
+  min-height: 100dvh;
   max-width: var(--layout-wrap);
 
   user-select: none;
 }
 
-.avatar {
-  justify-content: flex-end;
+.main {
   display: flex;
-}
-
-.container {
   flex-direction: column;
-  display: flex;
   flex: 1;
 
-  margin: 0 auto;
-
-  align-items: center;
+  place-items: center;
   justify-content: center;
 
-  width: 65%;
-}
+  gap: 3rem;
 
-button {
-  background-color: var(--button-color);
-  border-style: solid;
-  border-width: 1px;
-  border-radius: 25px;
+  .container {
+    display: flex;
+    flex-direction: column;
 
-  height: 2.6em;
-  width: 7em;
+    background-color: var(--bg-extra);
+    box-shadow: var(--shadow-l);
 
-  color: var(--text-main);
-}
+    padding: 1.5rem;
 
-button:hover {
-  border-color: var(--button-color);
-  border-style: solid;
-  border-width: 1px;
-  border-radius: 25px;
+    border-radius: 2rem;
 
-  background-color: transparent;
+    place-items: center;
 
-  color: var(--text-main);
+    gap: 2.5rem;
 
-  cursor: pointer;
-}
+    width: 50%;
 
-p {
-  font-size: 1rem;
+    span {
+      text-align: center;
+    }
+
+    button {
+      background-color: var(--primary);
+      box-shadow: var(--shadow-l);
+
+      border-radius: 2rem;
+      border-color: transparent;
+
+      height: 2rem;
+      width: 6rem;
+
+      color: var(--text);
+    }
+
+    button:hover {
+      border-color: var(--primary);
+      border-radius: 2rem;
+
+      background-color: transparent;
+
+      color: var(--text);
+
+      cursor: pointer;
+    }
+
+    p {
+      font-size: 1rem;
+    }
+  }
 }
 </style>
