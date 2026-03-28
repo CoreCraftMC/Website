@@ -19,7 +19,8 @@ footer {
 
   border-top: 0.125rem solid rgba(255, 255, 255, 0.6);
 
-  padding-top: 0.5rem;
+  padding-bottom: 0.7rem;
+  padding-top: 0.7rem;
 
   place-items: center;
 }
