@@ -77,7 +77,7 @@ const toggle = () => {
   .left-grid {
     display: flex;
 
-    width: 25%;
+    flex: 1;
 
     .button {
       background: linear-gradient(-85deg, var(--bg-extra) 35%, var(--primary));
@@ -104,8 +104,6 @@ const toggle = () => {
     justify-content: center;
     place-items: center;
 
-    width: 50%;
-
     gap: 1rem;
 
     .avatar {
@@ -119,7 +117,7 @@ const toggle = () => {
 
     place-items: center;
 
-    width: 25%;
+    flex: 1;
 
     gap: 1rem;
 
