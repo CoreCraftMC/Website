@@ -1,10 +1,15 @@
-import { defineContentConfig, defineCollection } from '@nuxt/content'
+import { defineCollection, defineContentConfig } from '@nuxt/content'
+//@ts-ignore
+import { z } from 'zod'
 
 export default defineContentConfig({
     collections: {
-        content: defineCollection({
+        blogs: defineCollection({
             type: 'page',
-            source: '**/*.md'
+            source: 'blog/*.md',
+            schema: z.object({
+                date: z.string()
+            })
         })
     }
 })
