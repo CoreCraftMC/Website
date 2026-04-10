@@ -42,7 +42,7 @@ const toggle = () => {
 
       <NuxtLink to="" class="link text disabled">Staff</NuxtLink>
 
-      <NuxtImg class="avatar" src="logo.png" alt="Logo" width="48" height="48"/>
+      <NuxtImg class="avatar" src="logo.webp" alt="Logo" width="48" height="48"/>
 
       <NuxtLink to="https://corecraft.tebex.io/" class="link text">Store</NuxtLink>
       <NuxtLink to="/vote" class="link text">Vote</NuxtLink>

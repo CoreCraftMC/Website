@@ -15,7 +15,7 @@ useHead({
 
     <div class="main">
       <div class="container">
-        <NuxtImg class="avatar" src="error.png" alt="Error" width="96" height="96"/>
+        <NuxtImg class="avatar" src="error.webp" alt="Error" width="96" height="96"/>
 
         <span>You sure you know where you are going? Do you need a map?</span>
 
