@@ -4,6 +4,11 @@
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineNuxtConfig({
+    routeRules: {
+        '/discord': { redirect: 'https://discord.gg/xaWTAyk2bX' },
+        '/store': { redirect: 'https://corecraft.tebex.io/' }
+    },
+
     app: {
         head: {
             charset: 'utf-8',

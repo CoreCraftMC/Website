@@ -44,7 +44,7 @@ const toggle = () => {
 
       <NuxtImg class="avatar" src="logo.webp" alt="Logo" width="48" height="48"/>
 
-      <NuxtLink to="https://corecraft.tebex.io/" class="link text">Store</NuxtLink>
+      <NuxtLink to="/store" class="link text">Store</NuxtLink>
       <NuxtLink to="/vote" class="link text">Vote</NuxtLink>
     </div>
 
@@ -56,7 +56,7 @@ const toggle = () => {
   </div>
 
   <div class="secondary">
-    <NuxtLink to="https://discord.gg/w7yCw4M9za" class="link"><Icon class="icon" name="ic:baseline-discord"/></NuxtLink>
+    <NuxtLink to="/discord" class="link"><Icon class="icon" name="ic:baseline-discord"/></NuxtLink>
     <NuxtLink to="https://twitter.com/CoreCraft_NW" class="link"><Icon class="icon" name="mdi:twitter"/></NuxtLink>
     <NuxtLink to="https://www.youtube.com/@CoreCraftNetwork" class="link"><Icon class="icon" name="mdi:youtube"/></NuxtLink>
   </div>
