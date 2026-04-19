@@ -28,6 +28,12 @@ export default defineNuxtConfig({
         }
     },
 
+    vue: {
+        compilerOptions: {
+            isCustomElement: (tag) => tag.startsWith('tebex-checkout')
+        }
+    },
+
     compatibilityDate: '2025-07-15',
 
     devtools: {

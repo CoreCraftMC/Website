@@ -1,18 +1,22 @@
 <script setup>
-import tebex from "@tebexio/tebex.js";
 import Layout from "~/layouts/layout.vue";
 
-const ident = ref("");
+import tebex from '@tebexio/tebex.js';
 
-// something to fetch the ident here
+const portal = () => {
+  tebex.portal.init({
+    token: "redacted",
+    theme: "auto" // Optional
+  })
 
-tebex.checkout.on("payment:open", (event) => {
-  console.log("Payment menu opened!", event);
-});
+  tebex.portal.launch();
+};
 </script>
 
 <template>
   <Layout page-title="CoreCraft | Store" page-description="Donate to support our server!">
-    {{ tebex.checkout }}
+    <div>
+      <button @click="portal">Pay with Tebex</button>
+    </div>
   </Layout>
 </template>
