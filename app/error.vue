@@ -5,7 +5,7 @@ import Footer from "@/components/ui/footer.vue";
 const handleError = () => clearError({ redirect: '/' })
 
 useHead({
-  title: 'CoreCraft | Error'
+  title: "CoreCraft | Error"
 })
 </script>
 
