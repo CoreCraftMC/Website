@@ -1,3 +1,141 @@
+---
+import { Icon } from "astro-icon/components";
+import { Image } from "astro:assets";
+
+import icon from "@assets/avatar.webp"
+---
+
 <html>
-    <h1>Guten Tag!</h1>
+<div class="container">
+    <div class="left-grid">
+        <span>play.corecraft.me</span>
+    </div>
+
+    <div class="center-grid">
+        <a href="/" class:list={['link', 'text']} aria-label="home-button">Home</a>
+        <a href="/" class:list={['link', 'disabled']} aria-label="staff-button">Staff</a>
+
+        <Image src={icon} alt="logo" class="avatar" width={48} height={48} loading="eager"/>
+
+        <a href="/" class:list={['link', 'disabled']} aria-label="store-button">Store</a>
+        <a href="/" class:list={['link', 'disabled']} aria-label="vote-button">Vote</a>
+    </div>
+
+    <div class="right-grid">
+        <Icon class:list={['icon', 'disabled']} name="mdi:account" size={24} />
+
+        <Icon class:list={['icon', 'disabled']} name="mdi:star" size={24}/>
+    </div>
+</div>
+
+<div class="secondary">
+    <a href="/discord" class="link" aria-label="discord-invite"><Icon class="icon" name="mdi:discord" size={24}/></a>
+    <a href="/twitter" class="link" aria-label="twitter-link"><Icon class="icon" name="mdi:twitter" size={24}/></a>
+    <a href="/youtube" class="link" aria-label="youtube-link"><Icon class="icon" name="mdi:youtube" size={24}/></a>
+</div>
 </html>
+
+<style scoped>
+    .container {
+        box-shadow: 0.0rem 0.1rem rgba(255, 255, 255, 0.6);
+
+        font-size: clamp(0.8rem, 1.5lvw, 1rem);
+
+        display: flex;
+
+        place-items: center;
+
+        height: 4rem;
+
+        .left-grid {
+            display: flex;
+
+            flex: 1;
+
+            .button {
+                background: linear-gradient(-85deg, var(--bg-extra) 35%, var(--primary));
+
+                border-radius: 0.5rem;
+
+                margin-left: 1rem;
+
+                width: 0.5rem;
+
+                display: flex;
+            }
+
+            @media screen and (max-width: 600px) {
+                .icon {
+                    padding-left: 1rem;
+                }
+            }
+        }
+
+        .center-grid {
+            display: flex;
+
+            justify-content: center;
+            place-items: center;
+
+            gap: 1rem;
+
+            .avatar {
+                border-radius: 1.5rem;
+            }
+        }
+
+        .right-grid {
+            display: flex;
+            justify-content: flex-end;
+
+            place-items: center;
+
+            flex: 1;
+
+            gap: 1rem;
+
+            @media screen and (max-width: 600px) {
+                .icon {
+                    padding-right: 1rem;
+                }
+            }
+        }
+    }
+
+    .secondary {
+        display: flex;
+        justify-content: center;
+
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+
+        gap: 1rem;
+    }
+
+    .icon {
+        display: flex;
+
+        height: clamp(1.5rem, 1.4lvw, 1.9rem);
+        width: clamp(1.5rem, 1.4lvw, 1.9rem);
+    }
+
+    .link {
+        color: white;
+
+        font-size: 1rem;
+
+        text-decoration: none;
+    }
+
+    .icon:hover, .text:hover {
+        color: var(--primary);
+    }
+
+    .disabled {
+        cursor: not-allowed;
+    }
+
+    .disabled:hover {
+        color: currentColor;
+    }
+</style>
