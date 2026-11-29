@@ -16,11 +16,7 @@ export default defineConfig({
       "/store": "https://corecraft.tebex.io/"
   },
 
-  integrations: [icon(
-      {
-          include: {
-              mdi: ["*"]
-          }
-      }
-  )]
+  integrations: [
+      icon()
+  ]
 });

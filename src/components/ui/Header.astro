@@ -2,7 +2,7 @@
 import { Icon } from "astro-icon/components";
 import { Image } from "astro:assets";
 
-import icon from "@assets/avatar.webp"
+import icon from "@assets/logo.webp"
 ---
 
 <html>
@@ -22,16 +22,14 @@ import icon from "@assets/avatar.webp"
     </div>
 
     <div class="right-grid">
-        <Icon class:list={['icon', 'disabled']} name="mdi:account" size={24} />
-
-        <Icon class:list={['icon', 'disabled']} name="mdi:star" size={24}/>
+        <Icon class:list={['icon', 'disabled']} name="material-symbols:moon-stars" size={24}/>
     </div>
 </div>
 
 <div class="secondary">
-    <a href="/discord" class="link" aria-label="discord-invite"><Icon class="icon" name="mdi:discord" size={24}/></a>
-    <a href="/twitter" class="link" aria-label="twitter-link"><Icon class="icon" name="mdi:twitter" size={24}/></a>
-    <a href="/youtube" class="link" aria-label="youtube-link"><Icon class="icon" name="mdi:youtube" size={24}/></a>
+    <a href="/discord" class="link" aria-label="discord-invite"><Icon class="icon" name="social/discord" size={24}/></a>
+    <a href="/twitter" class="link" aria-label="twitter-link"><Icon class="icon" name=social/twitter size={24}/></a>
+    <a href="/youtube" class="link" aria-label="youtube-link"><Icon class="icon" name="social/youtube" size={24}/></a>
 </div>
 </html>
 
@@ -91,6 +89,8 @@ import icon from "@assets/avatar.webp"
             place-items: center;
 
             flex: 1;
+
+            margin-right: 0.55rem;
 
             gap: 1rem;
 

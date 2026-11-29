@@ -12,6 +12,7 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@iconify-json/material-symbols": "^1.2.101",
     "@iconify-json/mdi": "^1.2.3",
     "astro": "^7.4.13",
     "astro-icon": "^1.2.0"
