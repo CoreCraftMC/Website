@@ -35,10 +35,83 @@ import Leaderboard from "@components/ui/vote/Leaderboard.astro";
 				<Leaderboard/>
 			</div>
 		</div>
+
+		<div class="third-container">
+			<div class="internal-third">
+				<div class="outer-lorem">
+				<span class="lorem">
+					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum a ante mauris. Aliquam fringilla mauris nulla, non eleifend mauris convallis vel. Nulla facilisi. Nulla semper at elit in ultrices. Cras dui justo
+				</span>
+
+				<span class="lorem">
+					Aliquam ligula nibh, convallis ac nisi sed, porttitor sodales velit. Quisque gravida tempus velit non elementum. Interdum et malesuada fames ac ante ipsum primis in faucibus. Maecenas convallis massa eget sapien tempor ultricies
+				</span>
+
+				<span class="lorem">
+					Aliquam dictum, felis quis tempor cursus, lacus libero pellentesque eros, quis pretium lacus orci eget elit. Nullam eu convallis quam. Integer vitae bibendum turpis. Nullam elementum odio in ante aliquam, quis placerat odio elementum.
+				</span>
+				</div>
+			</div>
+
+			<div class="frame">
+				<iframe src="https://discord.com/widget?id=1142362341095251998&theme=dark" width="256" height="512" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+			</div>
+		</div>
 	</div>
 </Layout>
 
 <style scoped>
+	iframe {
+		display: flex;
+		justify-content: flex-end;
+
+		border: 0;
+	}
+
+	.outer-lorem {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.lorem {
+		text-align: center;
+
+		padding: 0.3rem;
+
+		font-size: clamp(1rem, 1vw, 4rem);
+	}
+
+	.internal-third {
+		display: flex;
+		justify-content: flex-start;
+
+		background-color: var(--bg-extra);
+
+		width: 100%;
+
+		place-content: center;
+
+		border-radius: 0.8rem;
+	}
+
+	.frame {
+		width: 25%;
+
+		justify-content: center;
+
+		display: flex;
+	}
+
+	.third-container {
+		display: flex;
+
+		gap: 1rem;
+
+		width: 75%;
+
+		border-radius: 3rem;
+	}
+
 	.container {
 		display: flex;
 		flex-direction: column;
@@ -59,7 +132,7 @@ import Leaderboard from "@components/ui/vote/Leaderboard.astro";
 
 		justify-content: center;
 
-		min-width: 75%;
+		width: 75%;
 	}
 
 	@media (max-width: 768px) {
@@ -68,6 +141,13 @@ import Leaderboard from "@components/ui/vote/Leaderboard.astro";
 			display: flex;
 
 			gap: 0.9rem;
+		}
+
+		.third-container {
+			display: flex;
+			flex-direction: column;
+
+			place-items: center;
 		}
 	}
 
