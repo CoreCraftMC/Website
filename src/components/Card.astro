@@ -1,0 +1,54 @@
+---
+interface Props {
+    cardTitle: string;
+}
+
+const { cardTitle} = Astro.props
+---
+
+<div class="card-container">
+    <h1 class="card-title">
+        {cardTitle}
+    </h1>
+
+    <div class="card-body-text">
+        <slot></slot>
+    </div>
+</div>
+
+<style>
+    .card-container {
+        display: flex;
+        align-items: center;
+
+        flex-direction: column;
+        gap: 0.8rem;
+
+        border-radius: 0.8rem;
+
+        width: 100%;
+
+        background-color: var(--bg-extra);
+
+        border-style: solid;
+        border-width: 0.03rem;
+        border-color: white;
+    }
+
+    .card-body-text {
+        text-wrap: wrap;
+
+        text-align: center;
+
+        font-size: clamp(0.5rem, 2lvw, 1.1rem);
+
+        width: 75%;
+    }
+
+    .card-title {
+        margin-top: 0.3rem;
+
+        font-size: clamp(1.1rem, 3lvw, 2rem);
+        text-align: center;
+    }
+</style>

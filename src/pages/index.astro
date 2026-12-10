@@ -1,5 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Card from "@components/Card.astro";
+import CardBody from "@components/CardBody.astro";
+import Leaderboard from "@components/ui/vote/Leaderboard.astro";
 ---
 
 <Layout>
@@ -8,6 +11,29 @@ import Layout from '../layouts/Layout.astro';
 			<span class="title">Welcome to <span class="subtext"></span></span>
 
 			<p>A word from our sponsor! Testing... testing, is this thing on? If it isn't, oh well. If you are reading this.. It must work!</p>
+		</div>
+
+		<div class="secondary-container">
+			<div class="category">
+				<Card cardTitle="Vote to support our server!">
+					For every vote, you will automatically receive a key to open the vote crate.
+
+					<span>
+						<br/><br/>In addition, at the end of every month. the 3 players with the most votes will
+					receive the following rewards.
+
+						<br/><br/>20x Gold Keys
+						<br/>$10,000
+					</span>
+
+					<div class="links">
+						<CardBody bodyTitle="PlanetMinecraft" bodyLink="https://www.planetminecraft.com/server/corecraft-pvp-152/"/>
+						<CardBody bodyTitle="Modrinth" bodyLink="https://modrinth.com/server/corecraftnetwork"/>
+					</div>
+				</Card>
+
+				<Leaderboard/>
+			</div>
 		</div>
 	</div>
 </Layout>
@@ -19,9 +45,52 @@ import Layout from '../layouts/Layout.astro';
 
 		place-items: center;
 
-		padding-top: 0.3rem;
+		gap: 0.6rem;
 
 		width: 100%;
+	}
+
+	.secondary-container {
+		margin-top: 1.5rem;
+
+		display: flex;
+
+		gap: 1.5rem;
+
+		justify-content: center;
+
+		min-width: 75%;
+	}
+
+	@media (max-width: 768px) {
+		.secondary-container > .category {
+			flex-direction: column;
+			display: flex;
+
+			gap: 0.9rem;
+		}
+	}
+
+	.links {
+		display: flex;
+		flex-direction: column;
+
+		background-color: var(--bg-extra);
+		min-width: 50%;
+
+		place-items: center;
+	}
+
+	.secondary-container > .category {
+		background-color: var(--bg-dark);
+
+		border-radius: 0.8rem;
+
+		min-width: 35%;
+
+		display: flex;
+
+		gap: 0.9rem;
 	}
 
 	.info {

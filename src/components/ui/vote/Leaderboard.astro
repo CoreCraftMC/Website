@@ -1,0 +1,96 @@
+---
+
+---
+<div class="lb-container">
+    <h1 class="lb-title">Top 5 Voters</h1>
+
+    <div class="lb-button-container">
+        <div class="lb-button-active">
+            <span class="lb-text">Monthly</span>
+        </div>
+
+        <div class="lb-button">
+            <span class="lb-text">Weekly</span>
+        </div>
+    </div>
+
+
+    <ul class="lb-list">
+        <li class="lb-entry">ryderbelserion <span class="lb-text">108 Votes</span></li>
+        <li class="lb-entry">violators <span class="lb-text">50 Votes</span></li>
+        <li class="lb-entry">pugsforlife <span class="lb-text">47 Votes</span></li>
+        <li class="lb-entry">ashrune <span class="lb-text">20 Votes</span></li>
+        <li class="lb-entry">rukkhadevata <span class="lb-text">5 Votes</span></li>
+    </ul>
+</div>
+
+<style scoped>
+    @media (max-width: 768px) {
+        .lb-container {
+            width: 100%;
+        }
+    }
+
+    .lb-list {
+        list-style-type: decimal;
+
+        gap: 0.5rem;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .lb-entry {
+        text-decoration: underline;
+        text-decoration-color: gray;
+        text-underline-offset: 5px;
+    }
+
+    .lb-container {
+        display: flex;
+        align-items: center;
+
+        flex-direction: column;
+
+        gap: 0.8rem;
+
+        border-radius: 0.8rem;
+
+        min-width: 25%;
+
+        background-color: var(--bg-extra);
+
+        border-style: solid;
+        border-width: 0.03rem;
+        border-color: white;
+    }
+
+    .lb-title {
+        font-size: clamp(1.1rem, 3lvw, 2rem);
+        text-align: center;
+    }
+
+    .lb-button-container {
+        .lb-button-active {
+            background-color: var(--primary);
+
+            display: flex;
+            text-align: center;
+
+            padding: 0.4rem;
+        }
+
+        .lb-button {
+            display: flex;
+            place-items: center;
+
+            padding: 0.4rem;
+
+            background-color: var(--bg-dark);
+        }
+
+        gap: 0.6rem;
+
+        display: flex;
+        flex-direction: row;
+    }
+</style>

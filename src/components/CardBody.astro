@@ -1,0 +1,75 @@
+---
+import { Icon } from 'astro-icon/components';
+
+interface Props {
+    bodyTitle: string;
+    bodyLink: string;
+}
+
+const { bodyTitle, bodyLink} = Astro.props
+---
+
+<div class="card-body">
+    <a class="card-body-button-link" href={bodyLink} target="_blank" rel="noopener noreferrer">
+        <div class="card-body-button">
+            <span class="card-body-button-text">
+                <Icon class="icon" name="mdi:open-in-new" size={16}></Icon> {bodyTitle}
+            </span>
+        </div>
+    </a>
+</div>
+
+<style scoped>
+    .card-body {
+        gap: 0.4rem;
+
+        padding: 0.5rem;
+
+        min-width: clamp(50%, 3lvw, 100%);
+    }
+
+    .card-body-button {
+        background-color: var(--primary);
+        border-radius: 0.8rem;
+        padding: 0.3rem;
+
+        font-size: clamp(0.5rem, 3lvw, 0.9rem);
+
+        text-align: center;
+    }
+
+    .card-body-button:hover {
+        background-color: transparent;
+
+        color: var(--primary);
+
+        border-radius: 0.8rem;
+        border-color: var(--primary);
+        border-width: 0.08rem;
+        border-style: solid;
+    }
+
+    .card-body-button-text {
+        place-content: center;
+
+        gap: 0.3rem;
+
+        display: flex;
+    }
+
+    .card-body-button-link {
+        text-decoration: none;
+        color: white;
+    }
+
+    .card-body-button:hover .card-body-button-link {
+        color: var(--primary);
+    }
+
+    .icon {
+        flex-shrink: 0;
+
+        height: clamp(0.9rem, 1.5lvw, 1.3rem);
+        width: clamp(0.9rem, 1.5lvw, 1.3rem);
+    }
+</style>
