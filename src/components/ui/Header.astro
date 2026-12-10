@@ -8,7 +8,9 @@ import icon from "@assets/logo.webp"
 <html>
 <div class="container">
     <div class="left-grid">
-        <span>play.corecraft.me</span>
+        <div class="button">
+            <span>play.corecraft.me</span>
+        </div>
     </div>
 
     <div class="center-grid">
@@ -35,7 +37,7 @@ import icon from "@assets/logo.webp"
 
 <style scoped>
     @media (max-width: 542px) {
-        .left-grid > span {
+        .left-grid > .button {
             display: none;
         }
         .right-grid > .icon {
@@ -60,15 +62,13 @@ import icon from "@assets/logo.webp"
             flex: 1;
 
             .button {
-                background: linear-gradient(-85deg, var(--bg-extra) 35%, var(--primary));
+                background: linear-gradient(-160deg, var(--bg-extra) 35%, var(--primary));
 
                 border-radius: 0.5rem;
 
                 margin-left: 1rem;
 
-                width: 0.5rem;
-
-                display: flex;
+                padding: 0.3rem;
             }
 
             @media screen and (max-width: 600px) {
