@@ -27,13 +27,22 @@ import icon from "@assets/logo.webp"
 </div>
 
 <div class="secondary">
-    <a href="/discord" class="link" aria-label="discord-invite"><Icon class="icon" name="social/discord" size={24}/></a>
-    <a href="/twitter" class="link" aria-label="twitter-link"><Icon class="icon" name=social/twitter size={24}/></a>
-    <a href="/youtube" class="link" aria-label="youtube-link"><Icon class="icon" name="social/youtube" size={24}/></a>
+    <a href="/discord" class="link" aria-label="discord-invite" target="_blank" rel="noopener noreferrer"><Icon class="icon" name="social/discord" size={24}/></a>
+    <a href="/twitter" class="link" aria-label="twitter-link" target="_blank" rel="noopener noreferrer"><Icon class="icon" name=social/twitter size={24}/></a>
+    <a href="/youtube" class="link" aria-label="youtube-link" target="_blank" rel="noopener noreferrer"><Icon class="icon" name="social/youtube" size={24}/></a>
 </div>
 </html>
 
 <style scoped>
+    @media (max-width: 542px) {
+        .left-grid > span {
+            display: none;
+        }
+        .right-grid > .icon {
+            display: none;
+        }
+    }
+
     .container {
         box-shadow: 0.0rem 0.1rem rgba(255, 255, 255, 0.6);
 

@@ -4,7 +4,7 @@ import { Icon } from "astro-icon/components";
 
 <html>
 <footer>
-    <a href="https://github.com/ryderbelserion" aria-label="corecraft_github" class:list={['button']}>
+    <a href="https://github.com/ryderbelserion" aria-label="corecraft_github" class:list={['button']} target="_blank" rel="noopener noreferrer">
         <Icon name="mdi:github" size={24}/>
     </a>
 
@@ -16,6 +16,8 @@ import { Icon } from "astro-icon/components";
 
 <style scoped>
     footer {
+        margin-top: 0.8rem;
+
         display: flex;
         flex-direction: column;
 
@@ -37,6 +39,6 @@ import { Icon } from "astro-icon/components";
     }
 
     .button:hover {
-        color: var(#ea3a5e);
+        color: var(--primary);
     }
 </style>
