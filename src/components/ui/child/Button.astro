@@ -1,0 +1,27 @@
+---
+interface Props {
+    text: string;
+    background?: string;
+    font?: string;
+}
+
+const { text, background = "none", font = "1rem" } = Astro.props
+---
+
+<div class="button">
+    <span> {text} </span>
+</div>
+
+<style define:vars={{ background, font }}>
+    .button {
+        background: var(--background);
+
+        font-size: var(--font);
+
+        border-radius: 0.5rem;
+
+        margin-left: 1rem;
+
+        padding: 0.5rem;
+    }
+</style>
