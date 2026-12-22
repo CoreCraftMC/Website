@@ -1,0 +1,87 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+import CardBody from "@components/CardBody.astro";
+import Card from "@components/Card.astro";
+
+import Leaderboard from "@components/ui/vote/Leaderboard.astro";
+---
+
+<Layout>
+	<div class="container">
+		<div class="vote-category">
+			<Card cardTitle="Vote to support our server!">
+				<span class="vote-desc">
+					For every vote, you will automatically receive a key to open the vote crate.<br>
+
+					In addition, at the end of every month. the 3 players with the most votes will
+					receive the following rewards.<br>
+
+					<br>
+
+					20x Gold Keys<br>
+					$10,000
+				</span>
+
+				<div class="vote-links">
+					<CardBody bodyTitle="PlanetMinecraft" bodyLink="https://www.planetminecraft.com/server/corecraft-pvp-152/"/>
+					<CardBody bodyTitle="Modrinth" bodyLink="https://modrinth.com/server/corecraftnetwork"/>
+				</div>
+			</Card>
+
+			<Leaderboard/>
+		</div>
+	</div>
+</Layout>
+
+<style scoped>
+	.container {
+		display: flex;
+		flex-direction: column;
+
+		place-items: center;
+
+		gap: 0.5rem;
+
+		width: 100%;
+	}
+
+	.vote-category {
+		border-radius: 0.8rem;
+		margin-top: 1.5rem;
+
+		justify-content: center;
+		display: flex;
+		gap: 1.5rem;
+
+		min-width: 35%;
+		width: 75%;
+
+		background-color: var(--bg-dark);
+	}
+
+	@media (max-width: 768px) {
+		.vote-category {
+			flex-direction: column;
+			display: flex;
+
+			gap: 1rem;
+		}
+	}
+
+	.vote-desc {
+		padding: 1rem;
+	}
+
+	.vote-links {
+		display: flex;
+		flex-direction: column;
+
+		background-color: var(--bg-extra);
+		min-width: 50%;
+
+		place-items: center;
+
+		margin-top: 0.5rem;
+	}
+</style>

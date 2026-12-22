@@ -24,7 +24,7 @@ import Button from "@components/ui/child/Button.astro";
         <Image src={icon} alt="logo" class="avatar" width={48} height={48} loading="eager"/>
 
         <a href="/" class:list={['link', 'disabled']} aria-label="store-button">Store</a>
-        <a href="/" class:list={['link', 'disabled']} aria-label="vote-button">Vote</a>
+        <a href="/vote" class:list={['link', 'text']} aria-label="vote-button">Vote</a>
     </div>
 
     <div class="right-grid">
@@ -32,7 +32,7 @@ import Button from "@components/ui/child/Button.astro";
     </div>
 </div>
 
-<div class="secondary">
+<div class="overflow">
     <a href="/discord" class="link" aria-label="discord-invite" target="_blank" rel="noopener noreferrer"><Icon class="icon" name="social/discord" size={24}/></a>
     <a href="/twitter" class="link" aria-label="twitter-link" target="_blank" rel="noopener noreferrer"><Icon class="icon" name=social/twitter size={24}/></a>
     <a href="/youtube" class="link" aria-label="youtube-link" target="_blank" rel="noopener noreferrer"><Icon class="icon" name="social/youtube" size={24}/></a>
@@ -103,7 +103,7 @@ import Button from "@components/ui/child/Button.astro";
         }
     }
 
-    .secondary {
+    .overflow {
         display: flex;
         justify-content: center;
 

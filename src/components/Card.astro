@@ -22,16 +22,16 @@ const { cardTitle} = Astro.props
         place-items: center;
 
         flex-direction: column;
-        gap: 0.8rem;
+        gap: 1rem;
 
-        border-radius: 0.8rem;
+        border-radius: 1rem;
 
-        width: 100%;
+        max-width: 100%;
 
         background-color: var(--bg-extra);
 
         border-style: solid;
-        border-width: 0.03rem;
+        border-width: 0.05rem;
         border-color: white;
     }
 
@@ -40,15 +40,15 @@ const { cardTitle} = Astro.props
 
         text-align: center;
 
-        font-size: clamp(0.5rem, 2lvw, 1.1rem);
+        font-size: clamp(0.8rem, 2lvw, 1rem);
 
         width: 75%;
     }
 
     .card-title {
-        margin-top: 0.3rem;
+        margin-top: 0.5rem;
 
-        font-size: clamp(1.1rem, 3lvw, 2rem);
+        font-size: clamp(1rem, 3lvw, 2rem);
         text-align: center;
     }
 </style>
