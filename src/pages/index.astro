@@ -1,23 +1,31 @@
 ---
+import Title from "@components/ui/child/Title.astro";
 import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout>
 	<div class="container">
+		<Title
+			before="Core"
+			after="Craft"
+			description="A word from our sponsor! Testing... testing, is this thing on? If it isn't, oh well. If you are reading this.. It must work!"
+			text="Welcome to "
+		/>
 
 	</div>
 </Layout>
 
 <style scoped>
 	.container {
-		display: flex;
 		flex-direction: column;
+		display: flex;
+		gap: 0.5rem;
+
+		max-width: 100%;
 
 		place-items: center;
 
-		gap: 0.5rem;
-
-		width: 100%;
+		margin-top: 1rem;
 	}
 
 	@media (max-width: 768px) {

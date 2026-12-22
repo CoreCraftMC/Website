@@ -24,12 +24,6 @@ import "../styles/global.css"
 	 <div class="layout">
 		 <Header/>
 
-		 <div class="box">
-			 <span class="box-title">Welcome to <span class="subtext"></span></span>
-
-			 <span>A word from our sponsor! Testing... testing, is this thing on? If it isn't, oh well. If you are reading this.. It must work!</span>
-		 </div>
-
 		 <div class="main">
 			 <slot/>
 		 </div>
@@ -45,47 +39,13 @@ import "../styles/global.css"
 		flex-direction: column;
 		flex-wrap: wrap;
 
-		margin: 0 auto;
+		margin-inline: auto;
 
 		min-height: 100dvh;
 		max-width: var(--layout-wrap);
-
-		user-select: none;
 	}
 
 	.main {
 		flex: 1;
-	}
-
-	.box {
-		border-color: white;
-		border-style: solid;
-
-		box-sizing: border-box;
-
-		padding: 0.5rem;
-
-		max-width: 75%;
-
-		display: flex;
-		flex-direction: column;
-
-		text-align: center;
-		align-self: center;
-	}
-
-	.box-title {
-		font-weight: bold;
-
-		font-size: clamp(1.3rem, 3lvw, 2rem);
-	}
-
-	.subtext::before {
-		content: 'Core';
-		color: var(--primary);
-	}
-
-	.subtext::after {
-		content: 'Craft';
 	}
 </style>

@@ -5,10 +5,18 @@ import CardBody from "@components/CardBody.astro";
 import Card from "@components/Card.astro";
 
 import Leaderboard from "@components/ui/vote/Leaderboard.astro";
+import Title from "@components/ui/child/Title.astro";
 ---
 
 <Layout>
 	<div class="container">
+		<Title
+			before="Core"
+			after="Craft"
+			description="A word from our sponsor! Testing... testing, is this thing on? If it isn't, oh well. If you are reading this.. It must work!"
+			text="Welcome to "
+		/>
+
 		<div class="vote-category">
 			<Card cardTitle="Vote to support our server!">
 				<span class="vote-desc">
@@ -29,21 +37,22 @@ import Leaderboard from "@components/ui/vote/Leaderboard.astro";
 				</div>
 			</Card>
 
-			<Leaderboard/>
+			<div class="vote-leaderboard">
+				<Leaderboard/>
+			</div>
 		</div>
 	</div>
 </Layout>
 
 <style scoped>
 	.container {
-		display: flex;
 		flex-direction: column;
-
+		display: flex;
 		gap: 0.5rem;
 
-		width: 100%;
-		max-width: 75%;
-		margin-inline: auto;
+		max-width: 100%;
+
+		place-items: center;
 	}
 
 	.vote-category {
@@ -53,7 +62,7 @@ import Leaderboard from "@components/ui/vote/Leaderboard.astro";
 		display: flex;
 		gap: 1.5rem;
 
-		background-color: var(--bg-dark);
+		max-width: 75%;
 	}
 
 	@media (max-width: 1200px) {
@@ -70,10 +79,11 @@ import Leaderboard from "@components/ui/vote/Leaderboard.astro";
 	}
 
 	.vote-links {
-		display: flex;
 		flex-direction: column;
+		display: flex;
 
 		background-color: var(--bg-extra);
+
 		min-width: 50%;
 
 		place-items: center;

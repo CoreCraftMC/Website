@@ -1,0 +1,46 @@
+---
+interface Props {
+    description: string;
+    before: string;
+    after: string;
+    text: string;
+}
+
+const { description, before, after, text} = Astro.props
+---
+
+<div class="box">
+    <div class="title">
+        {text} {before && <span class="primary">{before}</span>}{after}
+    </div>
+
+    <span class="description">{description}</span>
+</div>
+
+<style define:vars={{ before, after }}>
+    .title {
+        font-weight: bold;
+
+        font-size: clamp(1.2rem, 3lvw, 2rem);
+    }
+
+    .box {
+        border-color: white;
+        border-style: solid;
+
+        box-sizing: border-box;
+
+        padding: 0.5rem;
+
+        max-width: 75%;
+
+        display: flex;
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .primary {
+        color: var(--primary);
+    }
+</style>
