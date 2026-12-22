@@ -14,27 +14,59 @@
         </div>
     </div>
 
+    <div class="vote-list">
+        <div class="vote-position">
+            <span class="number">1</span> <span class="author">ryderbelserion 108 Votes</span>
+        </div>
 
-    <ul class="lb-list">
-        <li class="lb-entry">ryderbelserion <span class="lb-text">108 Votes</span></li>
-        <li class="lb-entry">violators <span class="lb-text">50 Votes</span></li>
-        <li class="lb-entry">pugsforlife <span class="lb-text">47 Votes</span></li>
-        <li class="lb-entry">ashrune <span class="lb-text">20 Votes</span></li>
-        <li class="lb-entry">rukkhadevata <span class="lb-text">5 Votes</span></li>
-    </ul>
+        <div class="vote-position">
+            <span class="number">2</span> <span class="author">ashrune 97 Votes</span>
+        </div>
+
+        <div class="vote-position">
+            <span class="number">3</span> <span class="author">violators 68 Votes</span>
+        </div>
+    </div>
 </div>
 
 <style scoped>
+    .vote-list {
+        display: flex;
+        flex-direction: column;
+
+        width: 100%;
+
+        .vote-position {
+            display: flex;
+
+            padding: 0.5rem;
+
+            .number {
+                background-color: var(--primary);
+
+                border-bottom-left-radius: 0.5rem;
+                border-top-left-radius: 0.5rem;
+
+                padding: 0.5rem;
+            }
+
+            .author {
+                flex: 1;
+
+                background-color: var(--bg-dark);
+
+                border-bottom-right-radius: 0.5rem;
+                border-top-right-radius: 0.5rem;
+
+                padding: 0.5rem;
+            }
+        }
+    }
+
     @media (max-width: 768px) {
         .lb-container {
             width: 100%;
         }
-    }
-
-    .lb-list {
-        list-style-type: decimal;
-
-        gap: 0.5rem;
     }
 
     .lb-entry {
