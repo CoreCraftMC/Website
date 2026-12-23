@@ -72,6 +72,8 @@ import Title from "@components/ui/child/Title.astro";
 				display: flex;
 				place-content: center;
 
+				flex-flow: row wrap;
+
 				background-color: var(--bg-extra);
 			}
 
@@ -94,10 +96,6 @@ import Title from "@components/ui/child/Title.astro";
 					display: flex;
 
 					place-items: center;
-
-					@media (max-width: 600px) {
-						flex-direction: column;
-					}
 				}
 
 				.vote-rewards {
