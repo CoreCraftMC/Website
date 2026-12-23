@@ -11,7 +11,11 @@ const { bodyTitle, bodyLink} = Astro.props
 <div class="vote-body">
     <a class="vote-link" href={bodyLink} target="_blank" rel="noopener noreferrer">
         <div class="vote-button">
-            <Icon class="icon" name="mdi:open-in-new" size={16}></Icon> {bodyTitle}
+            <span class="text">
+                <Icon class="icon" name="mdi:open-in-new"></Icon>
+
+                {bodyTitle}
+            </span>
         </div>
     </a>
 </div>
@@ -25,11 +29,23 @@ const { bodyTitle, bodyLink} = Astro.props
         .vote-button {
             background-color: var(--primary);
 
-            text-align: center;
             display: flex;
-            gap: 0.4rem;
 
-            padding: 1rem;
+            padding: 0.5rem;
+
+            .text {
+                font-size: clamp(1rem, 2lvw, 1.4rem);
+
+                text-align: center;
+
+                display: flex;
+                gap: 0.08rem;
+
+                .icon {
+                    height: clamp(16px, 2lvw, 1.4rem);
+                    width: clamp(16px, 2vw, 1.4rem);
+                }
+            }
         }
 
         .vote-button:hover, .vote-link:hover {
