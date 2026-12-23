@@ -17,26 +17,33 @@ import Title from "@components/ui/child/Title.astro";
 		/>
 
 		<div class="vote-category">
-			<div class="vote-card">
-				<Card cardTitle="Vote to support our server!">
-					<span class="vote-desc">
-						For every vote, you will automatically receive a key to open the vote crate.<br>
+			<Card cardTitle="Vote to support our server!">
+				<span class="vote-desc">
+					For every vote, you will automatically receive a key to open the vote crate.<br>
 
-						In addition, at the end of every month. the 3 players with the most votes will
-						receive the following rewards.<br>
+					In addition, at the end of every month. the 3 players with the most votes will
+					receive the following rewards.<br>
 
-						<br>
+					<br>
+				</span>
 
-						20x Gold Keys<br>
-						$10,000
-					</span>
+				<div class="vote-gap">
+					<div class="vote-rewards">
+						<h3>Top Voter Rewards</h3>
+
+						<span>
+						- 10x Gold Keys<br>
+						- $10,000
+						</span>
+					</div>
 
 					<div class="vote-links">
-						<CardBody bodyLink="https://www.planetminecraft.com/server/corecraft-pvp-152/" bodyTitle="Vote Site #1"/>
+						<CardBody bodyLink="https://www.planetminecraft.com/server/corecraft-pvp-152" bodyTitle="Vote Site #1"/>
 						<CardBody bodyLink="https://modrinth.com/server/corecraftnetwork" bodyTitle="Vote Site #2"/>
+						<CardBody bodyLink="https://minecraft-mp.com/server-s368773" bodyTitle="Vote Site #3"/>
 					</div>
-				</Card>
-			</div>
+				</div>
+			</Card>
 
 			<div class="vote-leaderboard">
 				<Leaderboard/>
@@ -65,16 +72,33 @@ import Title from "@components/ui/child/Title.astro";
 
 		max-width: 75%;
 
-		.vote-card {
+		.vote-gap {
+			display: flex;
+			flex-direction: column;
+
+			gap: 1.5rem;
+
 			.vote-links {
-				display: flex;
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
 
 				background-color: var(--bg-extra);
 
 				justify-content: center;
 				place-items: center;
+			}
 
-				margin-top: 0.5rem;
+			.vote-rewards {
+				display: flex;
+				flex-direction: column;
+				width: 75%;
+
+				margin-inline: auto;
+				place-content: center;
+
+				padding: 0.5rem;
+
+				background-color: var(--bg-dark);
 			}
 		}
 	}
@@ -86,10 +110,14 @@ import Title from "@components/ui/child/Title.astro";
 
 			gap: 1rem;
 
-			.vote-card {
+			.vote-gap {
 				.vote-links {
 					flex-direction: column;
 					display: flex;
+				}
+
+				.vote-rewards {
+					width: 100%;
 				}
 			}
 		}
