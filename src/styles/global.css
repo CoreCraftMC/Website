@@ -3,11 +3,25 @@
     --light-body: #d7d7d4;
 
     --primary: #ea3a5e;
-    --text: #fff;
 
-    --bg-dark: oklch(0.28 0.02 242);
-    --bg-extra: oklch(0.33 0.03 247);
-    --bg: oklch(0.255 0.02 246);
+    --button-primary: #ea3a5e;
+    --button-secondary: #D3173D;
+    --button-other: #F06F89;
+    --button-hover:   #e32249;
+    --primary-glow:   oklch(0.62 0.22 12 / 0.25);
+
+    --text-primary:   oklch(0.96 0.01 246);  /* headers */
+    --text-secondary: oklch(0.78 0.02 246);  /* descriptions */
+    --text-muted:     oklch(0.60 0.02 246);  /* disabled text */
+
+    --border-subtle: oklch(0.35 0.025 245);
+    --border-strong: oklch(0.45 0.03 245);
+
+    --bg-base:     oklch(0.21 0.02 246);   /* Default page drop */
+    --bg:          oklch(0.255 0.02 246);  /* the backdrop */
+    --bg-dark:     oklch(0.28 0.02 242);   /* Focused elements */
+    --bg-extra:    oklch(0.33 0.03 247);   /* Hover or Active (like when a page is visited)*/
+    --bg-elevated: oklch(0.38 0.035 247);  /* Modals, dropdowns, tooltips */
 
     --shadow-s: inset 0 1px 2px #ffffff30,
     0 1px 2px #00000030,
