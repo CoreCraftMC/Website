@@ -17,24 +17,26 @@ import Title from "@components/ui/child/Title.astro";
 		/>
 
 		<div class="vote-category">
-			<Card cardTitle="Vote to support our server!">
-				<span class="vote-desc">
-					For every vote, you will automatically receive a key to open the vote crate.<br>
+			<div class="vote-card">
+				<Card cardTitle="Vote to support our server!">
+					<span class="vote-desc">
+						For every vote, you will automatically receive a key to open the vote crate.<br>
 
-					In addition, at the end of every month. the 3 players with the most votes will
-					receive the following rewards.<br>
+						In addition, at the end of every month. the 3 players with the most votes will
+						receive the following rewards.<br>
 
-					<br>
+						<br>
 
-					20x Gold Keys<br>
-					$10,000
-				</span>
+						20x Gold Keys<br>
+						$10,000
+					</span>
 
-				<div class="vote-links">
-					<CardBody bodyTitle="PlanetMinecraft" bodyLink="https://www.planetminecraft.com/server/corecraft-pvp-152/"/>
-					<CardBody bodyTitle="Modrinth" bodyLink="https://modrinth.com/server/corecraftnetwork"/>
-				</div>
-			</Card>
+					<div class="vote-links">
+						<CardBody bodyLink="https://www.planetminecraft.com/server/corecraft-pvp-152/" bodyTitle="Vote Site #1"/>
+						<CardBody bodyLink="https://modrinth.com/server/corecraftnetwork" bodyTitle="Vote Site #2"/>
+					</div>
+				</Card>
+			</div>
 
 			<div class="vote-leaderboard">
 				<Leaderboard/>
@@ -62,6 +64,19 @@ import Title from "@components/ui/child/Title.astro";
 		gap: 1.5rem;
 
 		max-width: 75%;
+
+		.vote-card {
+			.vote-links {
+				display: flex;
+
+				background-color: var(--bg-extra);
+
+				justify-content: center;
+				place-items: center;
+
+				margin-top: 0.5rem;
+			}
+		}
 	}
 
 	@media (max-width: 1200px) {
@@ -70,23 +85,13 @@ import Title from "@components/ui/child/Title.astro";
 			display: flex;
 
 			gap: 1rem;
+
+			.vote-card {
+				.vote-links {
+					flex-direction: column;
+					display: flex;
+				}
+			}
 		}
-	}
-
-	.vote-desc {
-		padding: 1rem;
-	}
-
-	.vote-links {
-		flex-direction: column;
-		display: flex;
-
-		background-color: var(--bg-extra);
-
-		min-width: 50%;
-
-		place-items: center;
-
-		margin-top: 0.5rem;
 	}
 </style>

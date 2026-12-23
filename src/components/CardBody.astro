@@ -8,68 +8,43 @@ interface Props {
 
 const { bodyTitle, bodyLink} = Astro.props
 ---
-
-<div class="card-body">
-    <a class="card-body-button-link" href={bodyLink} target="_blank" rel="noopener noreferrer">
-        <div class="card-body-button">
-            <span class="card-body-button-text">
-                <Icon class="icon" name="mdi:open-in-new" size={16}></Icon> {bodyTitle}
-            </span>
+<div class="vote-body">
+    <a class="vote-link" href={bodyLink} target="_blank" rel="noopener noreferrer">
+        <div class="vote-button">
+            <Icon class="icon" name="mdi:open-in-new" size={16}></Icon> {bodyTitle}
         </div>
     </a>
 </div>
 
 <style scoped>
-    .card-body {
-        gap: 0.4rem;
-
-        padding: 0.5rem;
-
-        width: clamp(65%, 3lvw, 100%);
-    }
-
-    .card-body-button {
-        background-color: var(--primary);
-        border-radius: 0.8rem;
-        padding: 0.2rem;
-
-        font-size: clamp(0.6rem, 2lvw, 1rem);
-
-        text-align: center;
-    }
-
-    .card-body-button:hover {
-        background-color: transparent;
-
-        color: var(--primary);
-
-        border-radius: 0.8rem;
-        border-color: var(--primary);
-        border-width: 0.08rem;
-        border-style: solid;
-    }
-
-    .card-body-button-text {
-        place-content: center;
-
-        gap: 0.3rem;
-
+    .vote-body {
         display: flex;
-    }
 
-    .card-body-button-link {
-        text-decoration: none;
-        color: white;
-    }
+        padding: 1rem;
 
-    .card-body-button:hover .card-body-button-link {
-        color: var(--primary);
-    }
+        .vote-button {
+            background-color: var(--primary);
 
-    .icon {
-        flex-shrink: 0;
+            text-align: center;
+            display: flex;
+            gap: 0.4rem;
 
-        height: clamp(0.9rem, 1.5lvw, 1.3rem);
-        width: clamp(0.9rem, 1.5lvw, 1.3rem);
+            padding: 1rem;
+        }
+
+        .vote-button:hover, .vote-link:hover {
+            background-color: transparent;
+
+            border-color: var(--primary);
+            border-width: 0.10rem;
+            border-style: solid;
+
+            color: var(--primary);
+        }
+
+        .vote-link {
+            text-decoration: none;
+            color: white;
+        }
     }
 </style>
