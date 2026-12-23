@@ -17,14 +17,6 @@ const { description, text, color } = Astro.props
 </div>
 
 <style define:vars={{color}} scoped>
-    .title {
-        font-weight: bold;
-
-        font-size: clamp(1.2rem, 3lvw, 2rem);
-
-        color: var(--color);
-    }
-
     .box {
         display: flex;
         flex-direction: column;
@@ -39,5 +31,19 @@ const { description, text, color } = Astro.props
         border-color: white;
 
         box-sizing: border-box;
+
+        .title {
+            font-weight: bold;
+
+            font-size: clamp(2rem, 3lvw, 2.5rem);
+
+            color: var(--color);
+
+            text-align: center;
+        }
+
+        .description {
+            text-align: center;
+        }
     }
 </style>
